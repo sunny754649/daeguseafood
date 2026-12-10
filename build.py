@@ -78,6 +78,10 @@ PAGE_TEMPLATE = Template("""<!DOCTYPE html>
 <meta name="keywords" content="$keywords">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="googlebot" content="index, follow, max-image-preview:large">
+
+<!-- 네이버 서치어드바이저 사이트 소유확인 -->
+<meta name="naver-site-verification" content="0075f22416822bd87652b54c26b843a3e7e4c7b5" />
+
 <link rel="canonical" href="$canonical">
 $alternates
 <meta name="author" content="Daegu Seafood Restaurant (대구횟집)">
