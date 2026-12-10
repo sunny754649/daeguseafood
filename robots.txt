@@ -1,4 +1,4 @@
-# 대구횟집 (Daegu Seafood) — https://daeguseafood.pages.dev
+# 대구횟집 (Daegu Seafood Restaurant) — https://daeguseafood.pages.dev
 
 User-agent: *
 Allow: /

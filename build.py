@@ -80,7 +80,7 @@ PAGE_TEMPLATE = Template("""<!DOCTYPE html>
 <meta name="googlebot" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="$canonical">
 $alternates
-<meta name="author" content="Daegu Seafood (대구횟집)">
+<meta name="author" content="Daegu Seafood Restaurant (대구횟집)">
 <meta name="theme-color" content="#0f2c42">
 <meta name="format-detection" content="telephone=yes">
 
@@ -92,7 +92,7 @@ $alternates
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Daegu Seafood (대구횟집)">
+<meta property="og:site_name" content="Daegu Seafood Restaurant (대구횟집)">
 <meta property="og:title" content="$og_title">
 <meta property="og:description" content="$og_description">
 <meta property="og:url" content="$canonical">
@@ -144,7 +144,13 @@ $jsonld_faq
 <header class="hero" id="top">
   <div>
     <p class="hero-kicker">$hero_kicker</p>
-    <h1>$hero_title <span>$hero_span</span></h1>
+    <h1 class="hero-lockup">
+      <span class="lockup-line">$brand_line1</span>
+      <span class="lockup-line lockup-line-sub">$brand_line2</span>
+      <span class="lockup-since">$brand_since</span>
+      <span class="lockup-local">$hero_title</span>
+    </h1>
+    <p class="hero-lead">$hero_span</p>
     <p class="hero-sub">$hero_sub</p>
     <div class="hero-cta">
       <a class="pill-cta pill-sea" href="tel:$phone_tel">$cta_call</a>
@@ -447,7 +453,10 @@ def render_page(data: dict, code: str, base: str) -> str:
         jsonld_faq=ld_block(faq_page),
         skip=esc(ui["skip"]),
         founded=esc(site["founded"]),
-        brand_name=esc(ui["heroTitle"]),
+        brand_name=esc(site["brand"]["name"]),
+        brand_line1=esc(site["brand"]["line1"]),
+        brand_line2=esc(site["brand"]["line2"]),
+        brand_since=esc(site["brand"]["since"]),
         nav_items=nav_items,
         lang_bar=lang_bar,
         booking_url=esc(links["naverBooking"]),
@@ -522,7 +531,7 @@ def render_robots(data: dict, base: str) -> str:
             "GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Perplexity-User",
             "Google-Extended", "ClaudeBot", "anthropic-ai", "Applebot", "Applebot-Extended",
             "cohere-ai", "YandexBot"]
-    lines = ["# 대구횟집 (Daegu Seafood) — " + base, ""]
+    lines = ["# 대구횟집 (Daegu Seafood Restaurant) — " + base, ""]
     lines += ["User-agent: *", "Allow: /", ""]
     for bot in bots:
         lines += ["User-agent: " + bot, "Allow: /", ""]
@@ -575,7 +584,7 @@ LLMS_TEMPLATE = Template("""# $title — 부산 자갈치시장 정찰제 횟집
 > Photo menus in Korean, English, Japanese and Chinese. Delivery via Yogiyo, takeout available.
 
 ## 기본 정보 (Key facts)
-- 상호 / Name: 대구횟집 · Daegu Seafood Restaurant (テグ刺身店 / 大邱生鱼片店 / 大邱生魚片店)
+- 상호 / Name: 대구횟집 · Daegu Seafood Restaurant (テグ刺身店 / 大邱海鲜馆 / 大邱海鮮館)
 - 개업 / Founded: $founded (어머니와 딸들이 운영 / mother and daughters)
 - 주소 / Address: $address ($postal, $country) / $address_en
 - 좌표 / Coordinates: $lat, $lng (자갈치시장 인근, 남포역 2번 출구 도보 3분 / near Jagalchi Market)

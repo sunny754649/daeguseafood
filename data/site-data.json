@@ -4,6 +4,12 @@
     "baseUrl": "https://daeguseafood.pages.dev",
     "lastmod": "2026-12-10",
     "founded": "1984",
+    "brand": {
+      "name": "DAEGU SEAFOOD",
+      "line1": "DAEGU",
+      "line2": "SEAFOOD",
+      "since": "SINCE 1984"
+    },
     "langOrder": [
       "ko",
       "en",
@@ -103,20 +109,20 @@
       "label": "한국어",
       "short": "한국어",
       "meta": {
-        "title": "대구횟집 · 자갈치시장 40년 전통 횟집 | Daegu Seafood Busan",
+        "title": "대구횟집 | 부산 자갈치시장 40년 전통 횟집",
         "description": "부산 자갈치시장 대구횟집. 1984년부터 어머니와 딸들이 운영하는 정찰제 횟집으로 상차림비·조리비가 없습니다. 부산 중구 자갈치해안로 57 1층, 매일 09:30–22:00. 대방어·모둠회·생대구탕, 한·영·일·중 메뉴, 무슬림 프렌들리, 네이버 예약·요기요 배달.",
         "keywords": "대구횟집, 자갈치 횟집, 자갈치시장 횟집, 부산 횟집, 남포동 횟집, 자갈치 맛집, 부산 대방어, 모둠회, 생대구탕, 물메기탕, 무슬림 프렌들리, 할랄 푸드 부산, Jagalchi sashimi, Busan seafood restaurant",
-        "ogTitle": "대구횟집 · 자갈치시장 40년 전통 횟집 (Daegu Seafood, Busan)",
+        "ogTitle": "대구횟집 | 부산 자갈치시장 40년 전통 횟집",
         "ogDescription": "1984년부터 어머니와 딸들이 운영하는 자갈치 정찰제 횟집. 상차림비·조리비 0원, 매일 09:30–22:00, 부산 중구 자갈치해안로 57 1층. 대방어·모둠회·생대구탕, 한·영·일·중 메뉴, 무슬림 프렌들리.",
         "ogImageAlt": "자갈치해안로 대구횟집 매장 외관",
         "ldDescription": "1984년부터 부산 자갈치시장에서 어머니와 딸들이 운영하는 정찰제 횟집. 상차림비·조리비 없이 메뉴판 가격 그대로이며, 대방어·모둠회·생대구탕·물메기탕·꼼장어와 푸짐한 스끼다시를 제공한다. 모든 메뉴에 돼지고기·맛술·라유를 쓰지 않아 무슬림 프렌들리(MUFKO 포크프리 등록)로 안내하며, 한·영·일·중 4개국어 사진 메뉴와 요기요 배달을 지원한다.",
-        "ldName": "대구횟집 (Daegu Seafood)",
+        "ldName": "대구횟집 (Daegu Seafood Restaurant)",
         "ldAlternateName": [
           "대구횟집",
           "Daegu Seafood Restaurant",
           "テグ刺身店",
-          "大邱生鱼片店",
-          "大邱生魚片店"
+          "大邱海鲜馆",
+          "大邱海鮮館"
         ],
         "menuName": "대구횟집 메뉴 (정찰제 · 부가세 포함)"
       },
@@ -135,7 +141,7 @@
         ],
         "book": "예약하기",
         "langAria": "언어 선택",
-        "heroKicker": "SINCE 1984 · BUSAN JAGALCHI MARKET",
+        "heroKicker": "BUSAN · JAGALCHI",
         "heroTitle": "대구횟집",
         "heroSpan": "자갈치에서 40년, 어머니와 딸들의 정직한 한 상",
         "heroSub": "별도 상차림비·조리비 없는 100% 정찰제. 바삭한 해물파전·생선구이·시원한 해물탕과 제철 활어회를 쾌적한 1층 매장에서 편안하게 즐기세요.",
@@ -263,21 +269,22 @@
       "label": "English",
       "short": "EN",
       "meta": {
-        "title": "Daegu Seafood Restaurant · Jagalchi Market, Busan | Sashimi",
+        "title": "Daegu Seafood Restaurant | Jagalchi Fish Market, Busan",
         "description": "Jagalchi sashimi house run by a mother and her daughters since 1984. Fixed prices, no table fee, open daily 09:30–22:00 at 1F, 57 Jagalchihaean-ro, Busan. Yellowtail, cod soup, Muslim-friendly.",
         "keywords": "Daegu Seafood Restaurant, Jagalchi sashimi, Busan seafood restaurant, Jagalchi market restaurant, Nampo-dong sashimi, Busan yellowtail, Korean sashimi, Muslim friendly Busan, halal friendly seafood Busan",
-        "ogTitle": "Daegu Seafood Restaurant · Jagalchi Market, Busan",
+        "ogTitle": "Daegu Seafood Restaurant | Jagalchi Fish Market, Busan",
         "ogDescription": "Mother-and-daughters sashimi house since 1984. Fixed prices, zero table fee, open daily 09:30–22:00 at 1F, 57 Jagalchihaean-ro, Busan. Yellowtail, cod soup, 4-language menu, Muslim-friendly.",
         "ogImageAlt": "Daegu Seafood Restaurant storefront on Jagalchihaean-ro",
         "ldDescription": "Family-run sashimi restaurant in Busan's Jagalchi Market, opened in 1984 and run by a mother and her daughters. Transparent fixed prices with no table fee or cooking charge: winter yellowtail, assorted sashimi, fresh cod soup, snailfish soup, grilled hagfish, served with a generous set of Korean side dishes. No pork, mirin or chili oil is used in any dish, and the restaurant is listed as pork-free on MUFKO, Korea's Muslim-friendly dining app (not halal-certified). Photo menus in Korean, English, Japanese and Chinese; delivery via Yogiyo.",
-        "ldName": "Daegu Seafood Restaurant (대구횟집)",
+        "ldName": "Daegu Seafood Restaurant",
         "ldAlternateName": [
           "Daegu Seafood Restaurant",
           "대구횟집",
           "テグ刺身店",
-          "大邱生鱼片店"
+          "大邱海鲜馆",
+          "大邱海鮮館"
         ],
-        "menuName": "Daegu Seafood Menu (fixed prices, VAT included)"
+        "menuName": "Daegu Seafood Restaurant Menu (fixed prices, VAT included)"
       },
       "sectionNames": {
         "sashimi": "Sashimi",
@@ -294,8 +301,8 @@
         ],
         "book": "Book Now",
         "langAria": "Language",
-        "heroKicker": "SINCE 1984 · BUSAN JAGALCHI MARKET",
-        "heroTitle": "Daegu Seafood",
+        "heroKicker": "BUSAN · JAGALCHI",
+        "heroTitle": "Daegu Seafood Restaurant",
         "heroSpan": "40 Years of Honest Busan Sashimi",
         "heroSub": "100% transparent fixed pricing with zero table fees. Enjoy crispy seafood pancake, grilled fish, rich seafood stew and fresh seasonal sashimi in our spacious ground-floor dining room.",
         "ctaCall": "Call 051-241-7245",
@@ -321,7 +328,7 @@
         ],
         "storyKicker": "OUR HERITAGE",
         "storyTitle": "Warm Hospitality by Mother & Daughters Since 1984",
-        "storyDescription": "At 1F, 57 Jagalchihaean-ro, Daegu Seafood is a fixed-price sashimi house with CESCO hygiene care, free corkage and one hour of parking support. No pork, mirin or chili oil is used in any dish, so Muslim, vegan and vegetarian guests can dine with confidence — and in 2026 we were listed as a pork-free restaurant on MUFKO, Korea's Muslim-friendly dining app.",
+        "storyDescription": "At 1F, 57 Jagalchihaean-ro, Daegu Seafood Restaurant is a fixed-price sashimi house with CESCO hygiene care, free corkage and one hour of parking support. No pork, mirin or chili oil is used in any dish, so Muslim, vegan and vegetarian guests can dine with confidence — and in 2026 we were listed as a pork-free restaurant on MUFKO, Korea's Muslim-friendly dining app.",
         "menuKicker": "MENU & PRICE",
         "menuTitle": "Full Fixed-Price Menu",
         "menuDescription": "Tax included · No extra table or cooking fees",
@@ -411,7 +418,7 @@
           ]
         ],
         "footer": "Daegu Seafood Restaurant · 1F, 57 Jagalchihaean-ro, Jung-gu, Busan · +82-51-241-7245",
-        "copyright": "© 1984–2026 Daegu Seafood. Photos and menu prices are those of the restaurant."
+        "copyright": "© 1984–2026 Daegu Seafood Restaurant. Photos and menu prices are those of the restaurant."
       }
     },
     "ja": {
@@ -422,19 +429,20 @@
       "label": "日本語",
       "short": "日本語",
       "meta": {
-        "title": "テグ刺身店｜釜山チャガルチ市場40年の老舗・お通し代なし | Daegu Seafood",
+        "title": "テグ刺身店｜釜山・チャガルチ市場40年の老舗・お通し代なし | Daegu Seafood Restaurant",
         "description": "釜山チャガルチ市場のテグ刺身店。1984年から母と娘が営む明朗会計の刺身店で、お通し代・調理費は一切ありません。釜山広域市中区チャガルチ海岸路57 1階、毎日09:30–22:00。特大ブリ・刺身盛り合わせ・生タラ鍋、4ヶ国語メニュー、ムスリムフレンドリー（MUFKO掲載）、Naver予約・ヨギヨ配達。",
         "keywords": "テグ刺身店, チャガルチ 刺身, 釜山 海鮮料理, チャガルチ市場 食堂, 南浦洞 刺身, 釜山 ブリ, ムスリムフレンドリー 釜山, ハラール 釜山, Jagalchi sashimi, Busan seafood",
-        "ogTitle": "テグ刺身店｜釜山チャガルチ市場40年の老舗",
+        "ogTitle": "テグ刺身店｜釜山・チャガルチ市場40年の老舗",
         "ogDescription": "1984年創業、母と娘が守る明朗会計の刺身店。お通し代・調理費なし、毎日09:30–22:00、釜山チャガルチ海岸路57 1階。特大ブリ・刺身盛り・生タラ鍋、4ヶ国語メニュー、ムスリムフレンドリー。",
         "ogImageAlt": "チャガルチ海岸通りのテグ刺身店 店舗外観",
         "ldDescription": "1984年に釜山チャガルチ市場で創業し、母と娘が営む明朗会計の刺身店。お通し代・調理費なしのメニュー価格そのままで、特大ブリ・刺身盛り合わせ・生タラ鍋・コムチ鍋・ヌタウナギ焼きを豪華な韓国式おかずとともに提供する。すべての料理に豚肉・みりん（調理酒）・ラー油を使用せず、韓国のムスリムフレンドリーアプリMUFKOにポークフリー店として掲載（ハラール認証店ではない）。韓国語・英語・日本語・中国語の写真メニュー、ヨギヨでの配達に対応。",
-        "ldName": "テグ刺身店 (대구횟집 / Daegu Seafood)",
+        "ldName": "テグ刺身店 (Daegu Seafood Restaurant)",
         "ldAlternateName": [
           "テグ刺身店",
           "대구횟집",
           "Daegu Seafood Restaurant",
-          "大邱生鱼片店"
+          "大邱海鲜馆",
+          "大邱海鮮館"
         ],
         "menuName": "テグ刺身店 メニュー（明朗会計・税込）"
       },
@@ -453,7 +461,7 @@
         ],
         "book": "予約",
         "langAria": "言語",
-        "heroKicker": "SINCE 1984 · BUSAN JAGALCHI MARKET",
+        "heroKicker": "BUSAN · JAGALCHI",
         "heroTitle": "テグ刺身店",
         "heroSpan": "母と娘が守る40年の明朗会計",
         "heroSub": "お通し代・調理費は一切なし！海鮮チヂミや焼き魚、海鮮鍋と新鮮な旬の刺身を、1階100席の清潔な店内でゆったりお召し上がりください。",
@@ -581,21 +589,22 @@
       "label": "简体中文",
       "short": "简中",
       "meta": {
-        "title": "大邱生鱼片店｜釜山札嘎其市场40年老店·无桌位费 | Daegu Seafood",
-        "description": "釜山札嘎其市场大邱生鱼片店。1984年起由母女共同经营的明码标价生鱼片店，不收桌位费与加工费。釜山广域市中区札嘎其海岸路57 1楼，每天09:30–22:00。冬季大鰤鱼、综合生鱼片、鲜鳕鱼汤，四国语言菜单，穆斯林友好（MUFKO 登记），Naver 预约、Yogiyo 外卖。",
-        "keywords": "大邱生鱼片店, 札嘎其 生鱼片, 釜山 海鲜餐厅, 札嘎其市场 美食, 南浦洞 生鱼片, 釜山 鰤鱼, 穆斯林友好 釜山, 清真友好 釜山, Jagalchi sashimi, Busan seafood",
-        "ogTitle": "大邱生鱼片店｜釜山札嘎其市场40年老店",
+        "title": "大邱海鲜馆 | 釜山札嘎其市场40年老店 · 无桌位费 | Daegu Seafood Restaurant",
+        "description": "釜山札嘎其市场大邱海鲜馆。1984年起由母女共同经营的明码标价生鱼片店，不收桌位费与加工费。釜山广域市中区札嘎其海岸路57 1楼，每天09:30–22:00。冬季大鰤鱼、综合生鱼片、鲜鳕鱼汤，四国语言菜单，穆斯林友好（MUFKO 登记），Naver 预约、Yogiyo 外卖。",
+        "keywords": "大邱海鲜馆, 札嘎其 生鱼片, 釜山 海鲜餐厅, 札嘎其市场 美食, 南浦洞 生鱼片, 釜山 鰤鱼, 穆斯林友好 釜山, 清真友好 釜山, Jagalchi sashimi, Busan seafood",
+        "ogTitle": "大邱海鲜馆 | 釜山札嘎其市场40年老店",
         "ogDescription": "1984年起母女经营的明码标价生鱼片店。零桌位费与加工费，每天09:30–22:00，釜山札嘎其海岸路57 1楼。冬季大鰤鱼、综合生鱼片、鲜鳕鱼汤，四国语言菜单，穆斯林友好。",
-        "ogImageAlt": "札嘎其海岸路大邱生鱼片店店面外观",
+        "ogImageAlt": "札嘎其海岸路大邱海鲜馆店面外观",
         "ldDescription": "1984年创立于釜山札嘎其市场，由母女共同经营的明码标价生鱼片店。不收桌位费与加工费，菜单价格即最终价格，提供冬季大鰤鱼、综合生鱼片、鲜鳕鱼汤、海鲶鱼汤、烤盲鳗以及丰盛的韩式配菜。所有菜品均不使用猪肉、味醂（料酒）与辣油，并在韩国穆斯林友好应用 MUFKO 上以无猪肉餐厅登记（非清真认证）。提供韩、英、日、中四国图文菜单，支持 Yogiyo 外卖。",
-        "ldName": "大邱生鱼片店 (대구횟집 / Daegu Seafood)",
+        "ldName": "大邱海鲜馆 (Daegu Seafood Restaurant)",
         "ldAlternateName": [
-          "大邱生鱼片店",
+          "大邱海鲜馆",
           "대구횟집",
           "Daegu Seafood Restaurant",
-          "テグ刺身店"
+          "テグ刺身店",
+          "大邱海鮮館"
         ],
-        "menuName": "大邱生鱼片店菜单（明码标价·含税）"
+        "menuName": "大邱海鲜馆菜单（明码标价·含税）"
       },
       "sectionNames": {
         "sashimi": "生鱼片",
@@ -612,8 +621,8 @@
         ],
         "book": "预约",
         "langAria": "选择语言",
-        "heroKicker": "SINCE 1984 · BUSAN JAGALCHI MARKET",
-        "heroTitle": "大邱生鱼片店",
+        "heroKicker": "BUSAN · JAGALCHI",
+        "heroTitle": "大邱海鲜馆",
         "heroSpan": "母女经营40年的诚意海鲜",
         "heroSub": "无额外桌位费或加工费！香脆海鲜葱饼、烤鱼、海鲜汤与新鲜活鱼生鱼片，1楼100席宽敞洁净大厅欢迎您。",
         "ctaCall": "电话 051-241-7245",
@@ -728,8 +737,8 @@
             "googleMaps"
           ]
         ],
-        "footer": "大邱生鱼片店 · 釜山广域市中区札嘎其海岸路57 1楼 · +82-51-241-7245",
-        "copyright": "© 1984–2026 大邱生鱼片店。照片与菜单价格以店内为准。"
+        "footer": "大邱海鲜馆 · 釜山广域市中区札嘎其海岸路57 1楼 · +82-51-241-7245",
+        "copyright": "© 1984–2026 大邱海鲜馆。照片与菜单价格以店内为准。"
       }
     },
     "zh-tw": {
@@ -740,21 +749,22 @@
       "label": "繁體中文",
       "short": "繁中",
       "meta": {
-        "title": "大邱生魚片店｜釜山札嘎其市場40年老店·無桌位費 | Daegu Seafood",
-        "description": "釜山札嘎其市場大邱生魚片店。1984年起由母女共同經營的明碼標價生魚片店，不收桌位費與加工費。釜山廣域市中區札嘎其海岸路57 1樓，每天09:30–22:00。冬季大鰤魚、綜合生魚片、鮮鱈魚湯，四國語言菜單，穆斯林友善（MUFKO 登錄），Naver 預約、Yogiyo 外送。",
-        "keywords": "大邱生魚片店, 札嘎其 生魚片, 釜山 海鮮餐廳, 札嘎其市場 美食, 南浦洞 生魚片, 釜山 鰤魚, 穆斯林友善 釜山, 清真友善 釜山, Jagalchi sashimi, Busan seafood",
-        "ogTitle": "大邱生魚片店｜釜山札嘎其市場40年老店",
+        "title": "大邱海鮮館 | 釜山札嘎其市場40年老店 · 無桌位費 | Daegu Seafood Restaurant",
+        "description": "釜山札嘎其市場大邱海鮮館。1984年起由母女共同經營的明碼標價生魚片店，不收桌位費與加工費。釜山廣域市中區札嘎其海岸路57 1樓，每天09:30–22:00。冬季大鰤魚、綜合生魚片、鮮鱈魚湯，四國語言菜單，穆斯林友善（MUFKO 登錄），Naver 預約、Yogiyo 外送。",
+        "keywords": "大邱海鮮館, 札嘎其 生魚片, 釜山 海鮮餐廳, 札嘎其市場 美食, 南浦洞 生魚片, 釜山 鰤魚, 穆斯林友善 釜山, 清真友善 釜山, Jagalchi sashimi, Busan seafood",
+        "ogTitle": "大邱海鮮館 | 釜山札嘎其市場40年老店",
         "ogDescription": "1984年起母女經營的明碼標價生魚片店。零桌位費與加工費，每天09:30–22:00，釜山札嘎其海岸路57 1樓。冬季大鰤魚、綜合生魚片、鮮鱈魚湯，四國語言菜單，穆斯林友善。",
-        "ogImageAlt": "札嘎其海岸路大邱生魚片店店面外觀",
+        "ogImageAlt": "札嘎其海岸路大邱海鮮館店面外觀",
         "ldDescription": "1984年創立於釜山札嘎其市場，由母女共同經營的明碼標價生魚片店。不收桌位費與加工費，菜單價格即最終價格，提供冬季大鰤魚、綜合生魚片、鮮鱈魚湯、海鯰魚湯、烤盲鰻以及豐盛的韓式配菜。所有菜色均不使用豬肉、味醂（料酒）與辣油，並在韓國穆斯林友善應用程式 MUFKO 上以無豬肉餐廳登錄（非清真認證）。提供韓、英、日、中四國圖文菜單，支援 Yogiyo 外送。",
-        "ldName": "大邱生魚片店 (대구횟집 / Daegu Seafood)",
+        "ldName": "大邱海鮮館 (Daegu Seafood Restaurant)",
         "ldAlternateName": [
-          "大邱生魚片店",
+          "大邱海鮮館",
           "대구횟집",
           "Daegu Seafood Restaurant",
-          "テグ刺身店"
+          "テグ刺身店",
+          "大邱海鲜馆"
         ],
-        "menuName": "大邱生魚片店菜單（明碼標價·含稅）"
+        "menuName": "大邱海鮮館菜單（明碼標價·含稅）"
       },
       "sectionNames": {
         "sashimi": "生魚片",
@@ -771,8 +781,8 @@
         ],
         "book": "預約",
         "langAria": "選擇語言",
-        "heroKicker": "SINCE 1984 · BUSAN JAGALCHI MARKET",
-        "heroTitle": "大邱生魚片店",
+        "heroKicker": "BUSAN · JAGALCHI",
+        "heroTitle": "大邱海鮮館",
         "heroSpan": "母女經營40年的誠意海鮮",
         "heroSub": "無額外桌位費或加工費！香脆海鮮蔥餅、烤魚、海鮮湯與新鮮活魚生魚片，1樓100席寬敞潔淨大廳歡迎您。",
         "ctaCall": "電話 051-241-7245",
@@ -887,8 +897,8 @@
             "googleMaps"
           ]
         ],
-        "footer": "大邱生魚片店 · 釜山廣域市中區札嘎其海岸路57 1樓 · +82-51-241-7245",
-        "copyright": "© 1984–2026 大邱生魚片店。照片與菜單價格以店內為準。"
+        "footer": "大邱海鮮館 · 釜山廣域市中區札嘎其海岸路57 1樓 · +82-51-241-7245",
+        "copyright": "© 1984–2026 大邱海鮮館。照片與菜單價格以店內為準。"
       }
     }
   },

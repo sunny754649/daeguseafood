@@ -59,6 +59,7 @@ site/daeguseafood/
 |---|---|
 | 메뉴 이름·가격 | `data/site-data.json` → `menu` |
 | 영업시간·전화·주소 | `data/site-data.json` → `site.hours`, `site.phone`, `site.address` |
+| 홈페이지 브랜드 표기(DAEGU SEAFOOD · SINCE 1984) | `data/site-data.json` → `site.brand` |
 | 소개 문구·FAQ·버튼 글자 | `data/site-data.json` → `languages.ko.ui` (언어별로 `en`, `ja`, `zh`, `zh-tw`) |
 | 검색에 나오는 제목·설명 | `data/site-data.json` → `languages.ko.meta` |
 | 사진 | `images/` 폴더의 파일 교체 |
