@@ -1,0 +1,1369 @@
+{
+  "_readme": "대구횟집 웹사이트의 모든 문구·메뉴·가격·링크가 이 파일 하나에 들어 있습니다. 수정한 뒤 `python3 build.py`를 실행하면 5개 언어 페이지와 sitemap.xml, llms.txt, robots.txt가 다시 만들어집니다.",
+  "site": {
+    "baseUrl": "https://daeguseafood.pages.dev",
+    "lastmod": "2026-12-10",
+    "founded": "1984",
+    "langOrder": [
+      "ko",
+      "en",
+      "ja",
+      "zh",
+      "zh-tw"
+    ],
+    "defaultLang": "ko",
+    "address": {
+      "street": "자갈치해안로 57 1층",
+      "locality": "부산광역시 중구",
+      "region": "부산광역시",
+      "postalCode": "48983",
+      "country": "KR",
+      "full_ko": "부산광역시 중구 자갈치해안로 57 1층",
+      "full_en": "1F, 57 Jagalchihaean-ro, Jung-gu, Busan, Republic of Korea"
+    },
+    "geo": {
+      "latitude": 35.09715,
+      "longitude": 129.03127
+    },
+    "phone": {
+      "display": "051-241-7245",
+      "tel": "+82512417245",
+      "schema": "+82-51-241-7245"
+    },
+    "hours": {
+      "opens": "09:30",
+      "closes": "22:00",
+      "lastOrder": "21:30",
+      "booking": "09:30-20:00"
+    },
+    "priceRange": "₩₩-₩₩₩",
+    "links": {
+      "naverPlace": "https://map.naver.com/p/entry/place/1438861381",
+      "naverBooking": "https://booking.naver.com/booking/6/bizes/1642467",
+      "mufko": "https://app.mufko.com/places/1574",
+      "kakaoMap": "https://place.map.kakao.com/34535482",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B5%AC%ED%9A%9F%EC%A7%91%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EC%9E%90%EA%B0%88%EC%B9%98%ED%95%B4%EC%95%88%EB%A1%9C%2057",
+      "googleCid": "https://maps.google.com/?cid=8512570337217654968"
+    },
+    "images": [
+      {
+        "file": "exterior.jpg",
+        "width": 1080,
+        "height": 1440
+      },
+      {
+        "file": "grilled-fish.jpg",
+        "width": 1440,
+        "height": 1080
+      },
+      {
+        "file": "haemultang.jpg",
+        "width": 1107,
+        "height": 1440
+      },
+      {
+        "file": "pajeon.jpg",
+        "width": 1440,
+        "height": 1440
+      }
+    ],
+    "amenities": [
+      {
+        "name_ko": "1시간 무료 주차",
+        "name_en": "1-hour free parking"
+      },
+      {
+        "name_ko": "콜키지 무료",
+        "name_en": "Free corkage"
+      },
+      {
+        "name_ko": "무료 Wi-Fi",
+        "name_en": "Free Wi-Fi"
+      },
+      {
+        "name_ko": "반려동물 동반",
+        "name_en": "Pet-friendly"
+      },
+      {
+        "name_ko": "단체석 최대 100명",
+        "name_en": "Group seating up to 100"
+      },
+      {
+        "name_ko": "포장·배달",
+        "name_en": "Takeout and delivery"
+      }
+    ]
+  },
+  "languages": {
+    "ko": {
+      "hreflang": "ko",
+      "htmlLang": "ko",
+      "path": "/",
+      "ogLocale": "ko_KR",
+      "label": "한국어",
+      "short": "한국어",
+      "meta": {
+        "title": "대구횟집 · 자갈치시장 40년 전통 횟집 | Daegu Seafood Busan",
+        "description": "부산 자갈치시장 대구횟집. 1984년부터 어머니와 딸들이 운영하는 정찰제 횟집으로 상차림비·조리비가 없습니다. 부산 중구 자갈치해안로 57 1층, 매일 09:30–22:00. 대방어·모둠회·생대구탕, 한·영·일·중 메뉴, 무슬림 프렌들리, 네이버 예약·요기요 배달.",
+        "keywords": "대구횟집, 자갈치 횟집, 자갈치시장 횟집, 부산 횟집, 남포동 횟집, 자갈치 맛집, 부산 대방어, 모둠회, 생대구탕, 물메기탕, 무슬림 프렌들리, 할랄 푸드 부산, Jagalchi sashimi, Busan seafood restaurant",
+        "ogTitle": "대구횟집 · 자갈치시장 40년 전통 횟집 (Daegu Seafood, Busan)",
+        "ogDescription": "1984년부터 어머니와 딸들이 운영하는 자갈치 정찰제 횟집. 상차림비·조리비 0원, 매일 09:30–22:00, 부산 중구 자갈치해안로 57 1층. 대방어·모둠회·생대구탕, 한·영·일·중 메뉴, 무슬림 프렌들리.",
+        "ogImageAlt": "자갈치해안로 대구횟집 매장 외관",
+        "ldDescription": "1984년부터 부산 자갈치시장에서 어머니와 딸들이 운영하는 정찰제 횟집. 상차림비·조리비 없이 메뉴판 가격 그대로이며, 대방어·모둠회·생대구탕·물메기탕·꼼장어와 푸짐한 스끼다시를 제공한다. 모든 메뉴에 돼지고기·맛술·라유를 쓰지 않아 무슬림 프렌들리(MUFKO 포크프리 등록)로 안내하며, 한·영·일·중 4개국어 사진 메뉴와 요기요 배달을 지원한다.",
+        "ldName": "대구횟집 (Daegu Seafood)",
+        "ldAlternateName": [
+          "대구횟집",
+          "Daegu Seafood Restaurant",
+          "テグ刺身店",
+          "大邱生鱼片店",
+          "大邱生魚片店"
+        ],
+        "menuName": "대구횟집 메뉴 (정찰제 · 부가세 포함)"
+      },
+      "sectionNames": {
+        "sashimi": "활어회 (Sashimi)",
+        "meal": "탕 · 식사 (Soup & Meals)",
+        "dish": "해산물 · 구이 (Seafood & Grill)"
+      },
+      "ui": {
+        "skip": "본문으로 바로가기",
+        "nav": [
+          "소개",
+          "메뉴",
+          "오시는 길",
+          "FAQ"
+        ],
+        "book": "예약하기",
+        "langAria": "언어 선택",
+        "heroKicker": "SINCE 1984 · BUSAN JAGALCHI MARKET",
+        "heroTitle": "대구횟집",
+        "heroSpan": "자갈치에서 40년, 어머니와 딸들의 정직한 한 상",
+        "heroSub": "별도 상차림비·조리비 없는 100% 정찰제. 바삭한 해물파전·생선구이·시원한 해물탕과 제철 활어회를 쾌적한 1층 매장에서 편안하게 즐기세요.",
+        "ctaCall": "전화 051-241-7245",
+        "ctaBook": "네이버 예약",
+        "ctaMap": "구글 지도",
+        "stats": [
+          [
+            "1984~",
+            "40년 모녀 운영"
+          ],
+          [
+            "0원",
+            "상차림비·조리비 없음"
+          ],
+          [
+            "4개국어",
+            "한·영·일·중 사진 메뉴"
+          ],
+          [
+            "100석",
+            "1층 쾌적한 단체석"
+          ]
+        ],
+        "storyKicker": "OUR HERITAGE",
+        "storyTitle": "1984년부터 어머니와 딸들이 지켜온 자갈치 대표 횟집",
+        "storyDescription": "자갈치해안로 57 1층에 자리한 대구횟집은 세스코 위생 관리, 콜키지 무료, 주차 1시간 지원까지 갖춘 정찰제 횟집입니다. 모든 메뉴에 돼지고기·맛술·라유를 쓰지 않아 무슬림 손님과 비건·채식 손님도 안심하고 드실 수 있으며, 2026년에는 무슬림 프렌들리 앱 MUFKO에 포크프리 매장으로 등록되었습니다.",
+        "menuKicker": "MENU & PRICE",
+        "menuTitle": "전체 메뉴 및 정찰제 가격",
+        "menuDescription": "부가세 포함 · 상차림비·조리비 0원",
+        "catAll": "전체",
+        "repBadge": "대표",
+        "visitKicker": "LOCATION",
+        "visitTitle": "오시는 길 · 영업 안내",
+        "faqKicker": "FAQ",
+        "faqTitle": "자주 묻는 질문",
+        "info": [
+          [
+            "주소",
+            "부산광역시 중구 자갈치해안로 57 1층 (남포동4가, 자갈치시장 인근)"
+          ],
+          [
+            "영업시간",
+            "매일 09:30 – 22:00 · 라스트 오더 21:30 · 연중무휴 (예약 가능 09:30 – 20:00)"
+          ],
+          [
+            "찾아오는 길",
+            "지하철 1호선 남포역 2번 출구 도보 3분(222m) · 자갈치역 인근"
+          ],
+          [
+            "주차",
+            "노상공영·골든·부림 주차장 1시간 무료 지원"
+          ],
+          [
+            "무슬림 안내",
+            "전 메뉴 돼지고기·맛술(조리용 술)·라유 미사용, 고기류는 전용 팬으로 분리 조리 (공식 할랄 인증 아님) · {mufko}"
+          ],
+          [
+            "배달·포장",
+            "요기요 등 배달앱 주문과 포장 가능"
+          ],
+          [
+            "편의",
+            "콜키지 무료 · 세스코 위생관리 · 반려동물 동반 · 무료 Wi-Fi · 단체석 최대 100명"
+          ]
+        ],
+        "mufkoLinkLabel": "MUFKO에서 보기",
+        "faqs": [
+          [
+            "상차림비나 조리비가 따로 있나요?",
+            "전혀 없습니다. 메뉴판에 적힌 가격 그대로 정찰제로 운영되며, 김치전·생선구이·매운탕 등 기본 스끼다시도 함께 제공됩니다."
+          ],
+          [
+            "무슬림 손님도 안심하고 먹을 수 있나요?",
+            "네. 공식 할랄 인증 매장은 아니지만 모든 메뉴에 돼지고기·맛술(조리용 술)·라유를 쓰지 않고, 고기류는 전용 팬으로 분리 조리합니다. 무슬림 프렌들리 앱 MUFKO에 포크프리 매장으로 등록되어 있어 인도네시아·말레이시아 손님이 많이 찾습니다."
+          ],
+          [
+            "예약은 어떻게 하나요?",
+            "네이버 예약(09:30~20:00 슬롯)이나 전화 051-241-7245로 하실 수 있습니다. 단체나 주말은 미리 예약하시는 편이 좋습니다."
+          ],
+          [
+            "영업시간과 위치를 알려 주세요.",
+            "매일 09:30~22:00(라스트 오더 21:30, 연중무휴)이며, 부산 중구 자갈치해안로 57 1층입니다. 지하철 1호선 남포역 2번 출구에서 도보 3분, 자갈치시장 바로 옆입니다."
+          ],
+          [
+            "혼자 가도 식사할 수 있나요?",
+            "네. 회정식(30,000원), 생대구탕·물메기탕(1인 25,000원), 생선구이정식·물회(20,000원), 회덮밥(18,000원) 등 1인 메뉴가 다양합니다."
+          ],
+          [
+            "배달이나 포장도 되나요?",
+            "네. 요기요 등 배달앱으로 주문하실 수 있고 매장 포장도 가능합니다. 회는 드시는 즉시 가장 맛있으니 매장 방문을 권합니다."
+          ]
+        ],
+        "footerLinks": [
+          [
+            "네이버 플레이스",
+            "naverPlace"
+          ],
+          [
+            "네이버 예약",
+            "naverBooking"
+          ],
+          [
+            "MUFKO 무슬림 프렌들리",
+            "mufko"
+          ],
+          [
+            "카카오맵",
+            "kakaoMap"
+          ],
+          [
+            "구글 지도",
+            "googleMaps"
+          ]
+        ],
+        "footer": "대구횟집 (Daegu Seafood Restaurant) · 부산광역시 중구 자갈치해안로 57 1층 · 051-241-7245",
+        "copyright": "© 1984–2026 대구횟집. 모든 사진과 메뉴 가격은 매장 기준입니다."
+      }
+    },
+    "en": {
+      "hreflang": "en",
+      "htmlLang": "en",
+      "path": "/en/",
+      "ogLocale": "en_US",
+      "label": "English",
+      "short": "EN",
+      "meta": {
+        "title": "Daegu Seafood Restaurant · Jagalchi Market, Busan | Sashimi",
+        "description": "Jagalchi sashimi house run by a mother and her daughters since 1984. Fixed prices, no table fee, open daily 09:30–22:00 at 1F, 57 Jagalchihaean-ro, Busan. Yellowtail, cod soup, Muslim-friendly.",
+        "keywords": "Daegu Seafood Restaurant, Jagalchi sashimi, Busan seafood restaurant, Jagalchi market restaurant, Nampo-dong sashimi, Busan yellowtail, Korean sashimi, Muslim friendly Busan, halal friendly seafood Busan",
+        "ogTitle": "Daegu Seafood Restaurant · Jagalchi Market, Busan",
+        "ogDescription": "Mother-and-daughters sashimi house since 1984. Fixed prices, zero table fee, open daily 09:30–22:00 at 1F, 57 Jagalchihaean-ro, Busan. Yellowtail, cod soup, 4-language menu, Muslim-friendly.",
+        "ogImageAlt": "Daegu Seafood Restaurant storefront on Jagalchihaean-ro",
+        "ldDescription": "Family-run sashimi restaurant in Busan's Jagalchi Market, opened in 1984 and run by a mother and her daughters. Transparent fixed prices with no table fee or cooking charge: winter yellowtail, assorted sashimi, fresh cod soup, snailfish soup, grilled hagfish, served with a generous set of Korean side dishes. No pork, mirin or chili oil is used in any dish, and the restaurant is listed as pork-free on MUFKO, Korea's Muslim-friendly dining app (not halal-certified). Photo menus in Korean, English, Japanese and Chinese; delivery via Yogiyo.",
+        "ldName": "Daegu Seafood Restaurant (대구횟집)",
+        "ldAlternateName": [
+          "Daegu Seafood Restaurant",
+          "대구횟집",
+          "テグ刺身店",
+          "大邱生鱼片店"
+        ],
+        "menuName": "Daegu Seafood Menu (fixed prices, VAT included)"
+      },
+      "sectionNames": {
+        "sashimi": "Sashimi",
+        "meal": "Soup & Meals",
+        "dish": "Seafood & Grill"
+      },
+      "ui": {
+        "skip": "Skip to content",
+        "nav": [
+          "Heritage",
+          "Menu",
+          "Visit",
+          "FAQ"
+        ],
+        "book": "Book Now",
+        "langAria": "Language",
+        "heroKicker": "SINCE 1984 · BUSAN JAGALCHI MARKET",
+        "heroTitle": "Daegu Seafood",
+        "heroSpan": "40 Years of Honest Busan Sashimi",
+        "heroSub": "100% transparent fixed pricing with zero table fees. Enjoy crispy seafood pancake, grilled fish, rich seafood stew and fresh seasonal sashimi in our spacious ground-floor dining room.",
+        "ctaCall": "Call 051-241-7245",
+        "ctaBook": "Naver Booking",
+        "ctaMap": "Google Maps",
+        "stats": [
+          [
+            "1984~",
+            "Mother & Daughters"
+          ],
+          [
+            "₩0",
+            "No Table/Cooking Fee"
+          ],
+          [
+            "4 Langs",
+            "Photo Menus Ready"
+          ],
+          [
+            "100 Seats",
+            "Spacious 1F Hall"
+          ]
+        ],
+        "storyKicker": "OUR HERITAGE",
+        "storyTitle": "Warm Hospitality by Mother & Daughters Since 1984",
+        "storyDescription": "At 1F, 57 Jagalchihaean-ro, Daegu Seafood is a fixed-price sashimi house with CESCO hygiene care, free corkage and one hour of parking support. No pork, mirin or chili oil is used in any dish, so Muslim, vegan and vegetarian guests can dine with confidence — and in 2026 we were listed as a pork-free restaurant on MUFKO, Korea's Muslim-friendly dining app.",
+        "menuKicker": "MENU & PRICE",
+        "menuTitle": "Full Fixed-Price Menu",
+        "menuDescription": "Tax included · No extra table or cooking fees",
+        "catAll": "All",
+        "repBadge": "Best",
+        "visitKicker": "LOCATION",
+        "visitTitle": "Location & Hours",
+        "faqKicker": "FAQ",
+        "faqTitle": "Frequently Asked Questions",
+        "info": [
+          [
+            "Address",
+            "1F, 57 Jagalchihaean-ro, Jung-gu, Busan (Nampo-dong 4-ga, beside Jagalchi Market)"
+          ],
+          [
+            "Hours",
+            "Daily 09:30 – 22:00 · Last order 21:30 · Open every day (booking 09:30 – 20:00)"
+          ],
+          [
+            "Getting here",
+            "3 min walk from Nampo Station Exit 2 (222 m), next to Jagalchi Station"
+          ],
+          [
+            "Parking",
+            "1 hour free at nearby public lots (Nohsang, Golden, Burim)"
+          ],
+          [
+            "Muslim-friendly",
+            "No pork, mirin (cooking alcohol) or chili oil in any dish; meat cooked in separate pans (not halal-certified) · {mufko}"
+          ],
+          [
+            "Delivery & takeout",
+            "Order through Yogiyo and other delivery apps; takeout available"
+          ],
+          [
+            "Amenities",
+            "Free corkage · CESCO hygiene · Pet-friendly · Free Wi-Fi · Group seating up to 100"
+          ]
+        ],
+        "mufkoLinkLabel": "See our MUFKO listing",
+        "faqs": [
+          [
+            "Are there any extra table or cooking fees?",
+            "None at all. Every price on the menu is final, and a generous set of Korean side dishes — kimchi pancake, grilled fish, spicy fish stew — comes with your order."
+          ],
+          [
+            "Is the food Muslim-friendly (pork-free and alcohol-free)?",
+            "We are not officially halal-certified, but no dish uses pork, mirin (cooking alcohol) or chili oil, and meat is cooked in separate pans. We are listed as a pork-free restaurant on MUFKO, Korea's Muslim-friendly dining app, and many guests from Indonesia and Malaysia dine with us."
+          ],
+          [
+            "How do I make a reservation?",
+            "Book online through Naver Booking (slots 09:30–20:00) or call +82-51-241-7245. Advance booking is recommended for groups and weekends."
+          ],
+          [
+            "What are your hours and where are you?",
+            "Open daily 09:30–22:00 (last order 21:30, every day of the year) at 1F, 57 Jagalchihaean-ro, Jung-gu, Busan — a 3-minute walk from Nampo Station Exit 2, right beside Jagalchi Market."
+          ],
+          [
+            "Can solo travellers dine here?",
+            "Yes. Solo-friendly options include the sashimi course set (₩30,000), fresh cod or snailfish soup (₩25,000 per person), grilled fish set or cold raw-fish soup (₩20,000) and sashimi rice bowl (₩18,000)."
+          ],
+          [
+            "Do you offer delivery or takeout?",
+            "Yes — order through Yogiyo and other delivery apps, or ask for takeout. Sashimi is at its best the moment it is served, so dining in is recommended."
+          ]
+        ],
+        "footerLinks": [
+          [
+            "Naver Place",
+            "naverPlace"
+          ],
+          [
+            "Naver Booking",
+            "naverBooking"
+          ],
+          [
+            "MUFKO (Muslim-friendly)",
+            "mufko"
+          ],
+          [
+            "Kakao Map",
+            "kakaoMap"
+          ],
+          [
+            "Google Maps",
+            "googleMaps"
+          ]
+        ],
+        "footer": "Daegu Seafood Restaurant · 1F, 57 Jagalchihaean-ro, Jung-gu, Busan · +82-51-241-7245",
+        "copyright": "© 1984–2026 Daegu Seafood. Photos and menu prices are those of the restaurant."
+      }
+    },
+    "ja": {
+      "hreflang": "ja",
+      "htmlLang": "ja",
+      "path": "/ja/",
+      "ogLocale": "ja_JP",
+      "label": "日本語",
+      "short": "日本語",
+      "meta": {
+        "title": "テグ刺身店｜釜山チャガルチ市場40年の老舗・お通し代なし | Daegu Seafood",
+        "description": "釜山チャガルチ市場のテグ刺身店。1984年から母と娘が営む明朗会計の刺身店で、お通し代・調理費は一切ありません。釜山広域市中区チャガルチ海岸路57 1階、毎日09:30–22:00。特大ブリ・刺身盛り合わせ・生タラ鍋、4ヶ国語メニュー、ムスリムフレンドリー（MUFKO掲載）、Naver予約・ヨギヨ配達。",
+        "keywords": "テグ刺身店, チャガルチ 刺身, 釜山 海鮮料理, チャガルチ市場 食堂, 南浦洞 刺身, 釜山 ブリ, ムスリムフレンドリー 釜山, ハラール 釜山, Jagalchi sashimi, Busan seafood",
+        "ogTitle": "テグ刺身店｜釜山チャガルチ市場40年の老舗",
+        "ogDescription": "1984年創業、母と娘が守る明朗会計の刺身店。お通し代・調理費なし、毎日09:30–22:00、釜山チャガルチ海岸路57 1階。特大ブリ・刺身盛り・生タラ鍋、4ヶ国語メニュー、ムスリムフレンドリー。",
+        "ogImageAlt": "チャガルチ海岸通りのテグ刺身店 店舗外観",
+        "ldDescription": "1984年に釜山チャガルチ市場で創業し、母と娘が営む明朗会計の刺身店。お通し代・調理費なしのメニュー価格そのままで、特大ブリ・刺身盛り合わせ・生タラ鍋・コムチ鍋・ヌタウナギ焼きを豪華な韓国式おかずとともに提供する。すべての料理に豚肉・みりん（調理酒）・ラー油を使用せず、韓国のムスリムフレンドリーアプリMUFKOにポークフリー店として掲載（ハラール認証店ではない）。韓国語・英語・日本語・中国語の写真メニュー、ヨギヨでの配達に対応。",
+        "ldName": "テグ刺身店 (대구횟집 / Daegu Seafood)",
+        "ldAlternateName": [
+          "テグ刺身店",
+          "대구횟집",
+          "Daegu Seafood Restaurant",
+          "大邱生鱼片店"
+        ],
+        "menuName": "テグ刺身店 メニュー（明朗会計・税込）"
+      },
+      "sectionNames": {
+        "sashimi": "お刺身",
+        "meal": "鍋・お食事",
+        "dish": "海鮮・焼き物"
+      },
+      "ui": {
+        "skip": "本文へスキップ",
+        "nav": [
+          "紹介",
+          "メニュー",
+          "アクセス",
+          "FAQ"
+        ],
+        "book": "予約",
+        "langAria": "言語",
+        "heroKicker": "SINCE 1984 · BUSAN JAGALCHI MARKET",
+        "heroTitle": "テグ刺身店",
+        "heroSpan": "母と娘が守る40年の明朗会計",
+        "heroSub": "お通し代・調理費は一切なし！海鮮チヂミや焼き魚、海鮮鍋と新鮮な旬の刺身を、1階100席の清潔な店内でゆったりお召し上がりください。",
+        "ctaCall": "電話 051-241-7245",
+        "ctaBook": "Naver予約",
+        "ctaMap": "Googleマップ",
+        "stats": [
+          [
+            "1984~",
+            "40年母娘経営"
+          ],
+          [
+            "0円",
+            "お通し代・調理費なし"
+          ],
+          [
+            "4ヶ国語",
+            "日本語写真メニュー"
+          ],
+          [
+            "100席",
+            "1階広々フロア"
+          ]
+        ],
+        "storyKicker": "OUR HERITAGE",
+        "storyTitle": "1984年創業、母と娘が守るチャガルチの老舗",
+        "storyDescription": "チャガルチ海岸路57 1階のテグ刺身店は、セスコ衛生管理・持ち込み無料・駐車1時間無料を備えた明朗会計の刺身店です。すべての料理に豚肉・みりん（調理酒）・ラー油を使用していないため、ムスリムのお客様やヴィーガン・ベジタリアンのお客様にも安心してお召し上がりいただけます。2026年には韓国のムスリムフレンドリーアプリMUFKOにポークフリー店として掲載されました。",
+        "menuKicker": "MENU & PRICE",
+        "menuTitle": "メニュー・価格一覧",
+        "menuDescription": "税込・お通し代・調理費 0ウォン",
+        "catAll": "すべて",
+        "repBadge": "人気",
+        "visitKicker": "LOCATION",
+        "visitTitle": "アクセス・営業時間",
+        "faqKicker": "FAQ",
+        "faqTitle": "よくある質問",
+        "info": [
+          [
+            "住所",
+            "釜山広域市中区チャガルチ海岸路57 1階（南浦洞4街、チャガルチ市場すぐ）"
+          ],
+          [
+            "営業時間",
+            "毎日 09:30 – 22:00 · ラストオーダー 21:30 · 年中無休（予約枠 09:30 – 20:00）"
+          ],
+          [
+            "アクセス",
+            "地下鉄1号線 南浦駅2番出口から徒歩3分（222m）・チャガルチ駅すぐ"
+          ],
+          [
+            "駐車場",
+            "近隣の公営・ゴールデン・プリン駐車場を1時間無料サポート"
+          ],
+          [
+            "ムスリム対応",
+            "全メニュー豚肉・みりん（調理酒）・ラー油不使用、肉類は専用フライパンで分けて調理（ハラール認証店ではありません）· {mufko}"
+          ],
+          [
+            "デリバリー・テイクアウト",
+            "ヨギヨなどのデリバリーアプリでの注文、テイクアウトも可能"
+          ],
+          [
+            "設備",
+            "持ち込み無料 · セスコ衛生管理 · ペット同伴可 · 無料Wi-Fi · 最大100名の団体席"
+          ]
+        ],
+        "mufkoLinkLabel": "MUFKOの掲載ページを見る",
+        "faqs": [
+          [
+            "お通し代や調理費はかかりますか？",
+            "一切かかりません。メニュー表の価格そのままの明朗会計で、キムチチヂミ・焼き魚・メウンタン（魚の辛口鍋）など基本のおかずも付きます。"
+          ],
+          [
+            "ムスリムフレンドリー対応はありますか？",
+            "公式のハラール認証店ではありませんが、全メニューに豚肉・みりん（調理酒）・ラー油を一切使用せず、肉類は専用フライパンで分けて調理しています。韓国のムスリムフレンドリーアプリMUFKOにポークフリー店として掲載されており、インドネシア・マレーシアからのお客様も多くご来店されています。"
+          ],
+          [
+            "予約はどうすればいいですか？",
+            "Naver予約（09:30〜20:00の枠）または電話 +82-51-241-7245 で承ります。団体・週末はご予約をおすすめします。"
+          ],
+          [
+            "営業時間と場所を教えてください。",
+            "毎日09:30〜22:00（ラストオーダー21:30・年中無休）、釜山広域市中区チャガルチ海岸路57 1階です。地下鉄1号線 南浦駅2番出口から徒歩3分、チャガルチ市場のすぐそばです。"
+          ],
+          [
+            "一人でも入れますか？",
+            "はい。お刺身定食（₩30,000）、生タラ鍋・コムチ鍋（1人前₩25,000）、焼き魚定食・ムルフェ（₩20,000）、刺身ビビンバ（₩18,000）など一人向けのメニューも豊富です。"
+          ],
+          [
+            "デリバリーやテイクアウトはできますか？",
+            "はい。ヨギヨなどのデリバリーアプリでの注文とテイクアウトが可能です。刺身は提供直後が一番美味しいので、店内でのお召し上がりをおすすめします。"
+          ]
+        ],
+        "footerLinks": [
+          [
+            "Naverプレイス",
+            "naverPlace"
+          ],
+          [
+            "Naver予約",
+            "naverBooking"
+          ],
+          [
+            "MUFKO（ムスリムフレンドリー）",
+            "mufko"
+          ],
+          [
+            "カカオマップ",
+            "kakaoMap"
+          ],
+          [
+            "Googleマップ",
+            "googleMaps"
+          ]
+        ],
+        "footer": "テグ刺身店 · 釜山広域市中区チャガルチ海岸路57 1階 · +82-51-241-7245",
+        "copyright": "© 1984–2026 テグ刺身店。写真とメニュー価格は店舗のものです。"
+      }
+    },
+    "zh": {
+      "hreflang": "zh-Hans",
+      "htmlLang": "zh-Hans",
+      "path": "/zh-cn/",
+      "ogLocale": "zh_CN",
+      "label": "简体中文",
+      "short": "简中",
+      "meta": {
+        "title": "大邱生鱼片店｜釜山札嘎其市场40年老店·无桌位费 | Daegu Seafood",
+        "description": "釜山札嘎其市场大邱生鱼片店。1984年起由母女共同经营的明码标价生鱼片店，不收桌位费与加工费。釜山广域市中区札嘎其海岸路57 1楼，每天09:30–22:00。冬季大鰤鱼、综合生鱼片、鲜鳕鱼汤，四国语言菜单，穆斯林友好（MUFKO 登记），Naver 预约、Yogiyo 外卖。",
+        "keywords": "大邱生鱼片店, 札嘎其 生鱼片, 釜山 海鲜餐厅, 札嘎其市场 美食, 南浦洞 生鱼片, 釜山 鰤鱼, 穆斯林友好 釜山, 清真友好 釜山, Jagalchi sashimi, Busan seafood",
+        "ogTitle": "大邱生鱼片店｜釜山札嘎其市场40年老店",
+        "ogDescription": "1984年起母女经营的明码标价生鱼片店。零桌位费与加工费，每天09:30–22:00，釜山札嘎其海岸路57 1楼。冬季大鰤鱼、综合生鱼片、鲜鳕鱼汤，四国语言菜单，穆斯林友好。",
+        "ogImageAlt": "札嘎其海岸路大邱生鱼片店店面外观",
+        "ldDescription": "1984年创立于釜山札嘎其市场，由母女共同经营的明码标价生鱼片店。不收桌位费与加工费，菜单价格即最终价格，提供冬季大鰤鱼、综合生鱼片、鲜鳕鱼汤、海鲶鱼汤、烤盲鳗以及丰盛的韩式配菜。所有菜品均不使用猪肉、味醂（料酒）与辣油，并在韩国穆斯林友好应用 MUFKO 上以无猪肉餐厅登记（非清真认证）。提供韩、英、日、中四国图文菜单，支持 Yogiyo 外卖。",
+        "ldName": "大邱生鱼片店 (대구횟집 / Daegu Seafood)",
+        "ldAlternateName": [
+          "大邱生鱼片店",
+          "대구횟집",
+          "Daegu Seafood Restaurant",
+          "テグ刺身店"
+        ],
+        "menuName": "大邱生鱼片店菜单（明码标价·含税）"
+      },
+      "sectionNames": {
+        "sashimi": "生鱼片",
+        "meal": "汤锅 · 主食",
+        "dish": "海鲜 · 烧烤"
+      },
+      "ui": {
+        "skip": "跳至正文",
+        "nav": [
+          "介绍",
+          "菜单",
+          "地址",
+          "FAQ"
+        ],
+        "book": "预约",
+        "langAria": "选择语言",
+        "heroKicker": "SINCE 1984 · BUSAN JAGALCHI MARKET",
+        "heroTitle": "大邱生鱼片店",
+        "heroSpan": "母女经营40年的诚意海鲜",
+        "heroSub": "无额外桌位费或加工费！香脆海鲜葱饼、烤鱼、海鲜汤与新鲜活鱼生鱼片，1楼100席宽敞洁净大厅欢迎您。",
+        "ctaCall": "电话 051-241-7245",
+        "ctaBook": "Naver 预约",
+        "ctaMap": "Google 地图",
+        "stats": [
+          [
+            "1984~",
+            "40年母女老店"
+          ],
+          [
+            "₩0",
+            "无桌位费/加工费"
+          ],
+          [
+            "4种语言",
+            "中文图文菜单"
+          ],
+          [
+            "100席",
+            "1楼宽敞大厅"
+          ]
+        ],
+        "storyKicker": "OUR HERITAGE",
+        "storyTitle": "1984年起母女共同守护的札嘎其名店",
+        "storyDescription": "位于札嘎其海岸路57号1楼的这家店，提供透明定价、CESCO 卫生认证、免开瓶费与免费停车1小时。所有菜品均不使用猪肉、味醂（料酒）和辣油，穆斯林、素食客人都可安心用餐；2026年已在穆斯林友好应用 MUFKO 上以无猪肉餐厅登记。",
+        "menuKicker": "MENU & PRICE",
+        "menuTitle": "全部菜单与价格",
+        "menuDescription": "含税 · 零桌位费与加工费",
+        "catAll": "全部",
+        "repBadge": "招牌",
+        "visitKicker": "LOCATION",
+        "visitTitle": "地址与营业时间",
+        "faqKicker": "FAQ",
+        "faqTitle": "常见问题",
+        "info": [
+          [
+            "地址",
+            "釜山广域市中区札嘎其海岸路57 1楼（南浦洞4街，札嘎其市场旁）"
+          ],
+          [
+            "营业时间",
+            "每天 09:30 – 22:00 · 最后点单 21:30 · 全年无休（可预约 09:30 – 20:00）"
+          ],
+          [
+            "交通",
+            "地铁1号线南浦站2号出口步行3分钟（222米），近札嘎其站"
+          ],
+          [
+            "停车",
+            "附近公营·Golden·Burim 停车场免费1小时"
+          ],
+          [
+            "清真友好提示",
+            "全菜单不含猪肉、味醂（料酒）及辣油，肉类使用专用煎锅分开烹饪（无清真认证）· {mufko}"
+          ],
+          [
+            "外卖·打包",
+            "支持 Yogiyo 等外卖平台下单与打包"
+          ],
+          [
+            "设施",
+            "免开瓶费 · CESCO 卫生认证 · 可携宠物 · 免费 Wi-Fi · 最多100人团体席"
+          ]
+        ],
+        "mufkoLinkLabel": "查看 MUFKO 登记页",
+        "faqs": [
+          [
+            "有额外桌位费或加工费吗？",
+            "完全没有。菜单价格即为最终价格，并附赠泡菜煎饼、烤鱼、辣鱼汤等丰盛的韩式配菜。"
+          ],
+          [
+            "穆斯林客人可以放心用餐吗？",
+            "本店虽无正式清真认证，但所有菜品均不使用猪肉、味醂（料酒）及辣油，肉类使用专用煎锅分开烹饪。本店已在穆斯林友好应用 MUFKO 上以无猪肉餐厅登记，印尼、马来西亚客人经常光临。"
+          ],
+          [
+            "如何预约？",
+            "可通过 Naver 预约（09:30–20:00 时段）或致电 +82-51-241-7245。团体与周末建议提前预约。"
+          ],
+          [
+            "营业时间和位置是？",
+            "每天 09:30–22:00（最后点单 21:30，全年无休），地址为釜山广域市中区札嘎其海岸路57 1楼。地铁1号线南浦站2号出口步行3分钟，紧邻札嘎其市场。"
+          ],
+          [
+            "一个人来吃方便吗？",
+            "非常欢迎。生鱼片套餐（₩30,000）、鲜鳕鱼汤·海鲶鱼汤（1人份 ₩25,000）、烤鱼套餐·冷拌生鱼汤（₩20,000）、生鱼片盖饭（₩18,000）等一人份菜单丰富。"
+          ],
+          [
+            "可以外卖或打包吗？",
+            "可以，通过 Yogiyo 等外卖平台下单，也可打包带走。生鱼片现切现吃最美味，建议在店内享用。"
+          ]
+        ],
+        "footerLinks": [
+          [
+            "Naver 地图",
+            "naverPlace"
+          ],
+          [
+            "Naver 预约",
+            "naverBooking"
+          ],
+          [
+            "MUFKO（穆斯林友好）",
+            "mufko"
+          ],
+          [
+            "Kakao 地图",
+            "kakaoMap"
+          ],
+          [
+            "Google 地图",
+            "googleMaps"
+          ]
+        ],
+        "footer": "大邱生鱼片店 · 釜山广域市中区札嘎其海岸路57 1楼 · +82-51-241-7245",
+        "copyright": "© 1984–2026 大邱生鱼片店。照片与菜单价格以店内为准。"
+      }
+    },
+    "zh-tw": {
+      "hreflang": "zh-Hant",
+      "htmlLang": "zh-Hant",
+      "path": "/zh-tw/",
+      "ogLocale": "zh_TW",
+      "label": "繁體中文",
+      "short": "繁中",
+      "meta": {
+        "title": "大邱生魚片店｜釜山札嘎其市場40年老店·無桌位費 | Daegu Seafood",
+        "description": "釜山札嘎其市場大邱生魚片店。1984年起由母女共同經營的明碼標價生魚片店，不收桌位費與加工費。釜山廣域市中區札嘎其海岸路57 1樓，每天09:30–22:00。冬季大鰤魚、綜合生魚片、鮮鱈魚湯，四國語言菜單，穆斯林友善（MUFKO 登錄），Naver 預約、Yogiyo 外送。",
+        "keywords": "大邱生魚片店, 札嘎其 生魚片, 釜山 海鮮餐廳, 札嘎其市場 美食, 南浦洞 生魚片, 釜山 鰤魚, 穆斯林友善 釜山, 清真友善 釜山, Jagalchi sashimi, Busan seafood",
+        "ogTitle": "大邱生魚片店｜釜山札嘎其市場40年老店",
+        "ogDescription": "1984年起母女經營的明碼標價生魚片店。零桌位費與加工費，每天09:30–22:00，釜山札嘎其海岸路57 1樓。冬季大鰤魚、綜合生魚片、鮮鱈魚湯，四國語言菜單，穆斯林友善。",
+        "ogImageAlt": "札嘎其海岸路大邱生魚片店店面外觀",
+        "ldDescription": "1984年創立於釜山札嘎其市場，由母女共同經營的明碼標價生魚片店。不收桌位費與加工費，菜單價格即最終價格，提供冬季大鰤魚、綜合生魚片、鮮鱈魚湯、海鯰魚湯、烤盲鰻以及豐盛的韓式配菜。所有菜色均不使用豬肉、味醂（料酒）與辣油，並在韓國穆斯林友善應用程式 MUFKO 上以無豬肉餐廳登錄（非清真認證）。提供韓、英、日、中四國圖文菜單，支援 Yogiyo 外送。",
+        "ldName": "大邱生魚片店 (대구횟집 / Daegu Seafood)",
+        "ldAlternateName": [
+          "大邱生魚片店",
+          "대구횟집",
+          "Daegu Seafood Restaurant",
+          "テグ刺身店"
+        ],
+        "menuName": "大邱生魚片店菜單（明碼標價·含稅）"
+      },
+      "sectionNames": {
+        "sashimi": "生魚片",
+        "meal": "湯鍋 · 主食",
+        "dish": "海鮮 · 燒烤"
+      },
+      "ui": {
+        "skip": "跳至正文",
+        "nav": [
+          "介紹",
+          "菜單",
+          "地址",
+          "FAQ"
+        ],
+        "book": "預約",
+        "langAria": "選擇語言",
+        "heroKicker": "SINCE 1984 · BUSAN JAGALCHI MARKET",
+        "heroTitle": "大邱生魚片店",
+        "heroSpan": "母女經營40年的誠意海鮮",
+        "heroSub": "無額外桌位費或加工費！香脆海鮮蔥餅、烤魚、海鮮湯與新鮮活魚生魚片，1樓100席寬敞潔淨大廳歡迎您。",
+        "ctaCall": "電話 051-241-7245",
+        "ctaBook": "Naver 預約",
+        "ctaMap": "Google 地圖",
+        "stats": [
+          [
+            "1984~",
+            "40年母女老店"
+          ],
+          [
+            "₩0",
+            "無桌位費/加工費"
+          ],
+          [
+            "4種語言",
+            "中文圖文菜單"
+          ],
+          [
+            "100席",
+            "1樓寬敞大廳"
+          ]
+        ],
+        "storyKicker": "OUR HERITAGE",
+        "storyTitle": "1984年起母女共同守護的札嘎其名店",
+        "storyDescription": "位於札嘎其海岸路57號1樓的這家店，提供透明定價、CESCO 衛生認證、免開瓶費與免費停車1小時。所有菜色均不使用豬肉、味醂（料酒）和辣油，穆斯林、素食客人都可安心用餐；2026年已在穆斯林友善應用程式 MUFKO 上以無豬肉餐廳登錄。",
+        "menuKicker": "MENU & PRICE",
+        "menuTitle": "全部菜單與價格",
+        "menuDescription": "含稅 · 零桌位費與加工費",
+        "catAll": "全部",
+        "repBadge": "招牌",
+        "visitKicker": "LOCATION",
+        "visitTitle": "地址與營業時間",
+        "faqKicker": "FAQ",
+        "faqTitle": "常見問題",
+        "info": [
+          [
+            "地址",
+            "釜山廣域市中區札嘎其海岸路57 1樓（南浦洞4街，札嘎其市場旁）"
+          ],
+          [
+            "營業時間",
+            "每天 09:30 – 22:00 · 最後點餐 21:30 · 全年無休（可預約 09:30 – 20:00）"
+          ],
+          [
+            "交通",
+            "地鐵1號線南浦站2號出口步行3分鐘（222公尺），近札嘎其站"
+          ],
+          [
+            "停車",
+            "附近公營·Golden·Burim 停車場免費1小時"
+          ],
+          [
+            "清真友善提示",
+            "全菜單不含豬肉、味醂（料酒）及辣油，肉類使用專用煎鍋分開烹調（無清真認證）· {mufko}"
+          ],
+          [
+            "外送·打包",
+            "支援 Yogiyo 等外送平台下單與打包"
+          ],
+          [
+            "設施",
+            "免開瓶費 · CESCO 衛生認證 · 可攜寵物 · 免費 Wi-Fi · 最多100人團體席"
+          ]
+        ],
+        "mufkoLinkLabel": "查看 MUFKO 登錄頁",
+        "faqs": [
+          [
+            "有額外桌位費或加工費嗎？",
+            "完全沒有。菜單價格即為最終價格，並附贈泡菜煎餅、烤魚、辣魚湯等豐盛的韓式配菜。"
+          ],
+          [
+            "穆斯林客人可以放心用餐嗎？",
+            "本店雖無正式清真認證，但所有菜色均不使用豬肉、味醂（料酒）及辣油，肉類使用專用煎鍋分開烹調。本店已在穆斯林友善應用程式 MUFKO 上以無豬肉餐廳登錄，印尼、馬來西亞客人經常光臨。"
+          ],
+          [
+            "如何預約？",
+            "可透過 Naver 預約（09:30–20:00 時段）或致電 +82-51-241-7245。團體與週末建議提前預約。"
+          ],
+          [
+            "營業時間和位置是？",
+            "每天 09:30–22:00（最後點餐 21:30，全年無休），地址為釜山廣域市中區札嘎其海岸路57 1樓。地鐵1號線南浦站2號出口步行3分鐘，緊鄰札嘎其市場。"
+          ],
+          [
+            "一個人來吃方便嗎？",
+            "非常歡迎。生魚片套餐（₩30,000）、鮮鱈魚湯·海鯰魚湯（1人份 ₩25,000）、烤魚套餐·冷拌生魚湯（₩20,000）、生魚片蓋飯（₩18,000）等一人份菜單豐富。"
+          ],
+          [
+            "可以外送或打包嗎？",
+            "可以，透過 Yogiyo 等外送平台下單，也可打包帶走。生魚片現切現吃最美味，建議在店內享用。"
+          ]
+        ],
+        "footerLinks": [
+          [
+            "Naver 地圖",
+            "naverPlace"
+          ],
+          [
+            "Naver 預約",
+            "naverBooking"
+          ],
+          [
+            "MUFKO（穆斯林友善）",
+            "mufko"
+          ],
+          [
+            "Kakao 地圖",
+            "kakaoMap"
+          ],
+          [
+            "Google 地圖",
+            "googleMaps"
+          ]
+        ],
+        "footer": "大邱生魚片店 · 釜山廣域市中區札嘎其海岸路57 1樓 · +82-51-241-7245",
+        "copyright": "© 1984–2026 大邱生魚片店。照片與菜單價格以店內為準。"
+      }
+    }
+  },
+  "categories": [
+    {
+      "key": "sashimi",
+      "labels": {
+        "ko": "활어회",
+        "en": "Sashimi",
+        "ja": "お刺身",
+        "zh": "生鱼片",
+        "zh-tw": "生魚片"
+      }
+    },
+    {
+      "key": "meal",
+      "labels": {
+        "ko": "탕 · 식사",
+        "en": "Soup & Meals",
+        "ja": "鍋・お食事",
+        "zh": "汤锅 · 主食",
+        "zh-tw": "湯鍋 · 主食"
+      }
+    },
+    {
+      "key": "dish",
+      "labels": {
+        "ko": "해산물 · 구이",
+        "en": "Seafood & Grill",
+        "ja": "海鮮・焼き物",
+        "zh": "海鲜 · 烧烤",
+        "zh-tw": "海鮮 · 燒烤"
+      }
+    }
+  ],
+  "menu": [
+    {
+      "category": "sashimi",
+      "representative": true,
+      "price": 100000,
+      "names": {
+        "ko": "대방어 (소)",
+        "en": "Winter Yellowtail (S)",
+        "ja": "特大ブリ刺身 (小)",
+        "zh": "冬季大鰤鱼 (小)",
+        "zh-tw": "冬季大鰤魚 (小)"
+      }
+    },
+    {
+      "category": "sashimi",
+      "representative": false,
+      "price": 150000,
+      "names": {
+        "ko": "대방어 (중)",
+        "en": "Winter Yellowtail (M)",
+        "ja": "特大ブリ刺身 (中)",
+        "zh": "冬季大鰤鱼 (中)",
+        "zh-tw": "冬季大鰤魚 (中)"
+      }
+    },
+    {
+      "category": "sashimi",
+      "representative": false,
+      "price": 200000,
+      "names": {
+        "ko": "대방어 (대)",
+        "en": "Winter Yellowtail (L)",
+        "ja": "特大ブリ刺身 (大)",
+        "zh": "冬季大鰤鱼 (大)",
+        "zh-tw": "冬季大鰤魚 (大)"
+      }
+    },
+    {
+      "category": "sashimi",
+      "representative": true,
+      "price": 70000,
+      "names": {
+        "ko": "모둠회 (소)",
+        "en": "Assorted Sashimi (S)",
+        "ja": "刺身盛り合わせ (小)",
+        "zh": "综合生鱼片 (小)",
+        "zh-tw": "綜合生魚片 (小)"
+      }
+    },
+    {
+      "category": "sashimi",
+      "representative": false,
+      "price": 100000,
+      "names": {
+        "ko": "모둠회 (중)",
+        "en": "Assorted Sashimi (M)",
+        "ja": "刺身盛り合わせ (中)",
+        "zh": "综合生鱼片 (中)",
+        "zh-tw": "綜合生魚片 (中)"
+      }
+    },
+    {
+      "category": "sashimi",
+      "representative": false,
+      "price": 150000,
+      "names": {
+        "ko": "모둠회 (대)",
+        "en": "Assorted Sashimi (L)",
+        "ja": "刺身盛り合わせ (大)",
+        "zh": "综合生鱼片 (大)",
+        "zh-tw": "綜合生魚片 (大)"
+      }
+    },
+    {
+      "category": "sashimi",
+      "representative": false,
+      "price": 80000,
+      "names": {
+        "ko": "자연산 참도다리 (소)",
+        "en": "Wild Flounder Sashimi (S)",
+        "ja": "天然メイタガレイ刺身 (小)",
+        "zh": "野生比目鱼生鱼片 (小)",
+        "zh-tw": "野生比目魚生魚片 (小)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": true,
+      "price": 30000,
+      "names": {
+        "ko": "회정식 (1인)",
+        "en": "Sashimi Course Set (1P)",
+        "ja": "お刺身定食 (1人前)",
+        "zh": "生鱼片套餐 (1人份)",
+        "zh-tw": "生魚片套餐 (1人份)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 25000,
+      "names": {
+        "ko": "생대구탕 (1인)",
+        "en": "Fresh Cod Soup (1P)",
+        "ja": "生タラ鍋 (1人前)",
+        "zh": "鲜鳕鱼汤 (1人份)",
+        "zh-tw": "鮮鱈魚湯 (1人份)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 50000,
+      "names": {
+        "ko": "생대구탕 (소)",
+        "en": "Fresh Cod Soup (S)",
+        "ja": "生タラ鍋 (小)",
+        "zh": "鲜鳕鱼汤 (小)",
+        "zh-tw": "鮮鱈魚湯 (小)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 80000,
+      "names": {
+        "ko": "생대구탕 (중)",
+        "en": "Fresh Cod Soup (M)",
+        "ja": "生タラ鍋 (中)",
+        "zh": "鲜鳕鱼汤 (中)",
+        "zh-tw": "鮮鱈魚湯 (中)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 100000,
+      "names": {
+        "ko": "생대구탕 (대)",
+        "en": "Fresh Cod Soup (L)",
+        "ja": "生タラ鍋 (大)",
+        "zh": "鲜鳕鱼汤 (大)",
+        "zh-tw": "鮮鱈魚湯 (大)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 25000,
+      "names": {
+        "ko": "물메기탕 (1인)",
+        "en": "Snailfish Soup (1P)",
+        "ja": "コムチ鍋 (1人前)",
+        "zh": "海鲶鱼汤 (1人份)",
+        "zh-tw": "海鯰魚湯 (1人份)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 50000,
+      "names": {
+        "ko": "물메기탕 (소)",
+        "en": "Snailfish Soup (S)",
+        "ja": "コムチ鍋 (小)",
+        "zh": "海鲶鱼汤 (小)",
+        "zh-tw": "海鯰魚湯 (小)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 80000,
+      "names": {
+        "ko": "물메기탕 (중)",
+        "en": "Snailfish Soup (M)",
+        "ja": "コムチ鍋 (中)",
+        "zh": "海鲶鱼汤 (中)",
+        "zh-tw": "海鯰魚湯 (中)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 100000,
+      "names": {
+        "ko": "물메기탕 (대)",
+        "en": "Snailfish Soup (L)",
+        "ja": "コムチ鍋 (大)",
+        "zh": "海鲶鱼汤 (大)",
+        "zh-tw": "海鯰魚湯 (大)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 20000,
+      "names": {
+        "ko": "대구탕 (1인)",
+        "en": "Cod Soup (1P)",
+        "ja": "タラ鍋 (1人前)",
+        "zh": "鳕鱼汤 (1人份)",
+        "zh-tw": "鱈魚湯 (1人份)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 20000,
+      "names": {
+        "ko": "생선구이정식 (1인)",
+        "en": "Grilled Fish Set (1P)",
+        "ja": "焼き魚定食 (1人前)",
+        "zh": "烤鱼套餐 (1人份)",
+        "zh-tw": "烤魚套餐 (1人份)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 30000,
+      "names": {
+        "ko": "명품물회 (1인)",
+        "en": "Premium Cold Raw Fish Soup (1P)",
+        "ja": "特選ムルフェ (1人前)",
+        "zh": "特选冷拌生鱼汤 (1人份)",
+        "zh-tw": "特選冷拌生魚湯 (1人份)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 20000,
+      "names": {
+        "ko": "물회 (1인)",
+        "en": "Cold Raw Fish Soup (1P)",
+        "ja": "ムルフェ (1人前)",
+        "zh": "韩式冷拌生鱼汤 (1人份)",
+        "zh-tw": "韓式冷拌生魚湯 (1人份)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 20000,
+      "names": {
+        "ko": "한치물회 (1인)",
+        "en": "Squid Cold Soup (1P)",
+        "ja": "ヤリイカムルフェ (1人前)",
+        "zh": "鱿鱼冷汤 (1人份)",
+        "zh-tw": "魷魚冷湯 (1人份)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 18000,
+      "names": {
+        "ko": "회덮밥 (1인)",
+        "en": "Sashimi Rice Bowl (1P)",
+        "ja": "刺身ビビンバ (1人前)",
+        "zh": "生鱼片盖饭 (1人份)",
+        "zh-tw": "生魚片蓋飯 (1人份)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 25000,
+      "names": {
+        "ko": "전복죽 (1인)",
+        "en": "Abalone Porridge (1P)",
+        "ja": "アワビお粥 (1人前)",
+        "zh": "鲍鱼粥 (1人份)",
+        "zh-tw": "鮑魚粥 (1人份)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 30000,
+      "names": {
+        "ko": "간장게장 (소)",
+        "en": "Soy Marinated Crab (S)",
+        "ja": "カンジャンケジャン (小)",
+        "zh": "酱油蟹 (小)",
+        "zh-tw": "醬油蟹 (小)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 50000,
+      "names": {
+        "ko": "간장게장 (대)",
+        "en": "Soy Marinated Crab (L)",
+        "ja": "カンジャンケジャン (大)",
+        "zh": "酱油蟹 (大)",
+        "zh-tw": "醬油蟹 (大)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 60000,
+      "names": {
+        "ko": "갈치조림 (소)",
+        "en": "Braised Cutlassfish (S)",
+        "ja": "太刀魚の煮付け (小)",
+        "zh": "红烧带鱼 (小)",
+        "zh-tw": "紅燒帶魚 (小)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 80000,
+      "names": {
+        "ko": "갈치조림 (중)",
+        "en": "Braised Cutlassfish (M)",
+        "ja": "太刀魚の煮付け (中)",
+        "zh": "红烧带鱼 (中)",
+        "zh-tw": "紅燒帶魚 (中)"
+      }
+    },
+    {
+      "category": "meal",
+      "representative": false,
+      "price": 100000,
+      "names": {
+        "ko": "갈치조림 (대)",
+        "en": "Braised Cutlassfish (L)",
+        "ja": "太刀魚の煮付け (大)",
+        "zh": "红烧带鱼 (大)",
+        "zh-tw": "紅燒帶魚 (大)"
+      }
+    },
+    {
+      "category": "dish",
+      "representative": false,
+      "price": 60000,
+      "names": {
+        "ko": "해물모둠 (소)",
+        "en": "Assorted Fresh Seafood (S)",
+        "ja": "海鮮盛り合わせ (小)",
+        "zh": "综合海鲜拼盘 (小)",
+        "zh-tw": "綜合海鮮拼盤 (小)"
+      }
+    },
+    {
+      "category": "dish",
+      "representative": false,
+      "price": 60000,
+      "names": {
+        "ko": "전복회 (소)",
+        "en": "Raw Abalone (S)",
+        "ja": "アワビ刺身 (小)",
+        "zh": "生鲍鱼片 (小)",
+        "zh-tw": "生鮑魚片 (小)"
+      }
+    },
+    {
+      "category": "dish",
+      "representative": false,
+      "price": 60000,
+      "names": {
+        "ko": "전복구이 (소)",
+        "en": "Grilled Abalone (S)",
+        "ja": "アワビバター焼き (小)",
+        "zh": "烤鲍鱼 (小)",
+        "zh-tw": "烤鮑魚 (小)"
+      }
+    },
+    {
+      "category": "dish",
+      "representative": false,
+      "price": 60000,
+      "names": {
+        "ko": "꼼장어 (소)",
+        "en": "Grilled Hagfish (S)",
+        "ja": "ヌタウナギ焼き (小)",
+        "zh": "烤盲鳗 (小)",
+        "zh-tw": "烤盲鰻 (小)"
+      }
+    },
+    {
+      "category": "dish",
+      "representative": false,
+      "price": 80000,
+      "names": {
+        "ko": "꼼장어 (중)",
+        "en": "Grilled Hagfish (M)",
+        "ja": "ヌタウナギ焼き (中)",
+        "zh": "烤盲鳗 (中)",
+        "zh-tw": "烤盲鰻 (中)"
+      }
+    },
+    {
+      "category": "dish",
+      "representative": false,
+      "price": 100000,
+      "names": {
+        "ko": "꼼장어 (대)",
+        "en": "Grilled Hagfish (L)",
+        "ja": "ヌタウナギ焼き (大)",
+        "zh": "烤盲鳗 (大)",
+        "zh-tw": "烤盲鰻 (大)"
+      }
+    }
+  ],
+  "gallery": {
+    "ko": [
+      "자갈치해안로 대구횟집 매장 외관",
+      "모둠생선구이 한상",
+      "전복·꽃게 가득 해물탕",
+      "바삭한 해물파전"
+    ],
+    "en": [
+      "Storefront on Jagalchihaean-ro",
+      "Grilled Assorted Fish Set",
+      "Rich Seafood Stew (Haemultang)",
+      "Crispy Seafood Pancake"
+    ],
+    "ja": [
+      "チャガルチ海岸通りの店舗外観",
+      "焼き魚盛り合わせ定食",
+      "アワビとワタリガニの海鮮鍋",
+      "サクサク海鮮チヂミ"
+    ],
+    "zh": [
+      "札嘎其海岸路店面外观",
+      "烤鱼拼盘套餐",
+      "鲍鱼梭子蟹海鲜汤",
+      "香脆海鲜葱饼"
+    ],
+    "zh-tw": [
+      "札嘎其海岸路店面外觀",
+      "烤魚拼盤套餐",
+      "鮑魚梭子蟹海鮮湯",
+      "香脆海鮮蔥餅"
+    ]
+  }
+}

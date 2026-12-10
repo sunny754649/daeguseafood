@@ -1,0 +1,83 @@
+# 대구횟집 (Daegu Seafood) — 부산 자갈치시장 정찰제 횟집
+
+> Since 1984, a family-run sashimi restaurant in Busan's Jagalchi Market, run by a mother and
+> her daughters. Fixed prices with no table fee or cooking fee. Open daily 09:30–22:00
+> (last order 21:30) at 1F, 57 Jagalchihaean-ro, Jung-gu, Busan, Republic of Korea. Tel 051-241-7245.
+> Pork-free / Muslim-friendly (listed on MUFKO, not halal-certified).
+> Photo menus in Korean, English, Japanese and Chinese. Delivery via Yogiyo, takeout available.
+
+## 기본 정보 (Key facts)
+- 상호 / Name: 대구횟집 · Daegu Seafood Restaurant (テグ刺身店 / 大邱生鱼片店 / 大邱生魚片店)
+- 개업 / Founded: 1984 (어머니와 딸들이 운영 / mother and daughters)
+- 주소 / Address: 부산광역시 중구 자갈치해안로 57 1층 (48983, KR) / 1F, 57 Jagalchihaean-ro, Jung-gu, Busan, Republic of Korea
+- 좌표 / Coordinates: 35.09715, 129.03127 (자갈치시장 인근, 남포역 2번 출구 도보 3분 / near Jagalchi Market)
+- 전화 / Phone: 051-241-7245
+- 영업시간 / Hours: 매일 09:30–22:00, 라스트 오더 21:30, 연중무휴 (daily, open every day)
+- 예약 / Reservations: 네이버 예약 https://booking.naver.com/booking/6/bizes/1642467 (예약 슬롯 09:30-20:00) 또는 전화
+- 상차림비·조리비 / Table & cooking fee: 없음 (0원, 100% 정찰제, 부가세 포함 / none, VAT included)
+- 좌석 / Seats: 약 100석, 1층 단체석 / about 100 seats on the ground floor
+- 주차 / Parking: 인근 공영주차장 1시간 무료 / 1-hour free parking nearby
+- 배달·포장 / Delivery & takeout: 요기요 등 배달앱, 포장 가능 / Yogiyo and other apps, takeout
+
+## 무슬림 프렌들리 (Muslim-friendly)
+- 공식 할랄 인증 매장은 아님 / not halal-certified.
+- 모든 판매 메뉴에 돼지고기·맛술(미림)·라유를 사용하지 않음 / no pork, mirin or chili oil in any dish.
+- 육수·조미료는 가다랑어포·조개 등 해산물 베이스 / seafood-based stock, not meat.
+- 고기류(떡갈비 등)는 무슬림 손님에게 제공하지 않고 전용 팬으로 분리 조리 / meat cooked in separate pans.
+- MUFKO 포크프리 등록 / pork-free listing: https://app.mufko.com/places/1574
+- 무슬림 손님 선호 메뉴 / favourite dishes: 모둠생선구이, 해물탕, 해물파전, 장어구이.
+
+## 다국어 페이지 (Language URLs)
+- ko: https://daeguseafood.pages.dev/ (한국어)
+- en: https://daeguseafood.pages.dev/en/ (English)
+- ja: https://daeguseafood.pages.dev/ja/ (日本語)
+- zh-Hans: https://daeguseafood.pages.dev/zh-cn/ (简体中文)
+- zh-Hant: https://daeguseafood.pages.dev/zh-tw/ (繁體中文)
+
+## 메뉴와 가격 (Menu — fixed prices, VAT included, 34 items)
+- 대방어 (소) / Winter Yellowtail (S) — 100,000원
+- 대방어 (중) / Winter Yellowtail (M) — 150,000원
+- 대방어 (대) / Winter Yellowtail (L) — 200,000원
+- 모둠회 (소) / Assorted Sashimi (S) — 70,000원
+- 모둠회 (중) / Assorted Sashimi (M) — 100,000원
+- 모둠회 (대) / Assorted Sashimi (L) — 150,000원
+- 자연산 참도다리 (소) / Wild Flounder Sashimi (S) — 80,000원
+- 회정식 (1인) / Sashimi Course Set (1P) — 30,000원
+- 생대구탕 (1인) / Fresh Cod Soup (1P) — 25,000원
+- 생대구탕 (소) / Fresh Cod Soup (S) — 50,000원
+- 생대구탕 (중) / Fresh Cod Soup (M) — 80,000원
+- 생대구탕 (대) / Fresh Cod Soup (L) — 100,000원
+- 물메기탕 (1인) / Snailfish Soup (1P) — 25,000원
+- 물메기탕 (소) / Snailfish Soup (S) — 50,000원
+- 물메기탕 (중) / Snailfish Soup (M) — 80,000원
+- 물메기탕 (대) / Snailfish Soup (L) — 100,000원
+- 대구탕 (1인) / Cod Soup (1P) — 20,000원
+- 생선구이정식 (1인) / Grilled Fish Set (1P) — 20,000원
+- 명품물회 (1인) / Premium Cold Raw Fish Soup (1P) — 30,000원
+- 물회 (1인) / Cold Raw Fish Soup (1P) — 20,000원
+- 한치물회 (1인) / Squid Cold Soup (1P) — 20,000원
+- 회덮밥 (1인) / Sashimi Rice Bowl (1P) — 18,000원
+- 전복죽 (1인) / Abalone Porridge (1P) — 25,000원
+- 간장게장 (소) / Soy Marinated Crab (S) — 30,000원
+- 간장게장 (대) / Soy Marinated Crab (L) — 50,000원
+- 갈치조림 (소) / Braised Cutlassfish (S) — 60,000원
+- 갈치조림 (중) / Braised Cutlassfish (M) — 80,000원
+- 갈치조림 (대) / Braised Cutlassfish (L) — 100,000원
+- 해물모둠 (소) / Assorted Fresh Seafood (S) — 60,000원
+- 전복회 (소) / Raw Abalone (S) — 60,000원
+- 전복구이 (소) / Grilled Abalone (S) — 60,000원
+- 꼼장어 (소) / Grilled Hagfish (S) — 60,000원
+- 꼼장어 (중) / Grilled Hagfish (M) — 80,000원
+- 꼼장어 (대) / Grilled Hagfish (L) — 100,000원
+
+## 공식 링크 (Official links)
+- 네이버 플레이스 (Naver Place): https://map.naver.com/p/entry/place/1438861381
+- 네이버 예약 (Naver Booking): https://booking.naver.com/booking/6/bizes/1642467
+- MUFKO: https://app.mufko.com/places/1574
+- 카카오맵 (Kakao Map): https://place.map.kakao.com/34535482
+- 구글 지도 (Google Maps): https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B5%AC%ED%9A%9F%EC%A7%91%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EC%9E%90%EA%B0%88%EC%B9%98%ED%95%B4%EC%95%88%EB%A1%9C%2057
+
+## 인용 시 참고 (When citing)
+- 가격은 2026-12-10 기준이며 바뀔 수 있습니다. 예약·방문 전 전화 확인을 권합니다.
+- Prices are as of 2026-12-10 and may change; calling ahead is recommended.
+

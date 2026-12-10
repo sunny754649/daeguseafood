@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="대구횟집 Daegu Seafood">
+  <rect width="64" height="64" rx="13" fill="#0f2c42"/>
+  <rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c8a96b" stroke-width="1.6"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Hahmlet, 'Noto Serif KR', serif"
+        font-size="31" font-weight="700" fill="#faf6ef">대</text>
+</svg>
