@@ -27,13 +27,29 @@ site/daeguseafood/
 ├── build.py              5개 언어 페이지를 다시 만드는 빌드 스크립트
 ├── assets/css/style.css  공통 디자인(색·글꼴·레이아웃)
 ├── assets/js/main.js     메뉴 카테고리 필터 + 사진 크게 보기 (없어도 내용은 다 보임)
-├── images/               매장·음식 사진 4장
+├── images/               매장·음식 사진 4장 (배포용 · 1440px 이하로 줄인 파일)
+├── originals/images/     위 사진의 휴대폰 원본 4장 (1536~2048px · 배포에는 쓰지 않음)
 ├── favicon.svg           탭 아이콘
 └── README.md             이 문서
 ```
 
 > `← build.py가 자동 생성` 표시가 있는 파일은 **직접 고치지 마세요.**
 > 다음 빌드 때 덮어쓰여집니다. 내용은 항상 `data/site-data.json`에서 고칩니다.
+
+### 디자인 구조 (2026-12-10 리뉴얼 v2)
+
+화면 디자인은 `assets/css/style.css` 하나에 들어 있고, 파일이 두 층으로 나뉩니다.
+
+1. **위쪽 기본 스타일** — 페이지 구조(격자·여백·메뉴 줄 등)를 잡는 부분입니다.
+2. **아래쪽 `Heritage editorial redesign` 블록** — 리뉴얼 v2의 색·서체·레이아웃입니다.
+   한지 아이보리(`--paper #f7f4ed`) · 딥그린(`--sea #283d38`) · 황동(`--brass #88765c`),
+   각진 모서리, 딥그린 푸터. 위쪽 스타일의 색은 이 블록의 `:root` 변수로 덮입니다.
+3. **맨 끝 `Preserve original photo proportions` 블록** — 사진을 자르지 않고
+   원본 비율 그대로 보여 주는 규칙(`aspect-ratio:auto` · `height:auto` · `object-fit:contain`).
+   사진이 잘리거나 비율이 깨지면 이 블록을 지우지 말고 여기서 고칩니다.
+
+색을 바꾸려면 2번 블록의 `:root` 값만 고치면 5개 언어 페이지가 한꺼번에 바뀝니다.
+레이아웃(칸 수·간격)을 바꾸려면 2·3번 블록의 해당 규칙을 고칩니다.
 
 ---
 
@@ -46,7 +62,7 @@ site/daeguseafood/
 | 소개 문구·FAQ·버튼 글자 | `data/site-data.json` → `languages.ko.ui` (언어별로 `en`, `ja`, `zh`, `zh-tw`) |
 | 검색에 나오는 제목·설명 | `data/site-data.json` → `languages.ko.meta` |
 | 사진 | `images/` 폴더의 파일 교체 |
-| 색·글꼴·여백 | `assets/css/style.css` |
+| 색·글꼴·여백 | `assets/css/style.css` 아래쪽 `Heritage editorial redesign` 블록 |
 | 사이트 주소(도메인) | `data/site-data.json` → `site.baseUrl` |
 
 ### 메뉴 가격 바꾸기 (예: 모둠회 소 70,000원 → 75,000원)
