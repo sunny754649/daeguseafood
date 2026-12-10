@@ -594,7 +594,7 @@ LLMS_TEMPLATE = Template("""# $title — 부산 자갈치시장 정찰제 횟집
 > Photo menus in Korean, English, Japanese and Chinese. Delivery via Yogiyo, takeout available.
 
 ## 기본 정보 (Key facts)
-- 상호 / Name: 대구횟집 · Daegu Seafood Restaurant (テグ刺身店 / 大邱海鲜馆 / 大邱海鮮館)
+- 상호 / Name: 대구횟집 · Daegu Seafood Restaurant (テグフェッチプ（대구횟집） / 大邱海鲜馆 / 大邱海鮮館)
 - 개업 / Founded: $founded (어머니와 딸들이 운영 / mother and daughters)
 - 주소 / Address: $address ($postal, $country) / $address_en
 - 좌표 / Coordinates: $lat, $lng (자갈치시장 인근, 남포역 2번 출구 도보 3분 / near Jagalchi Market)
