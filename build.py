@@ -557,6 +557,10 @@ def render_llms(data: dict, base: str) -> str:
         for item in data["menu"])
     hours = site["hours"]
 
+    def faq_lines(code: str) -> str:
+        return "\n".join("- Q. {}\n  A. {}".format(question, answer)
+                         for question, answer in data["languages"][code]["ui"]["faqs"])
+
     return LLMS_TEMPLATE.substitute(
         title=data["languages"][site.get("defaultLang", "ko")]["meta"]["ldName"],
         address=site["address"]["full_ko"],
@@ -576,6 +580,8 @@ def render_llms(data: dict, base: str) -> str:
         lastmod=site["lastmod"],
         urls=urls,
         menu=menu_lines,
+        faq_ko=faq_lines("ko"),
+        faq_en=faq_lines("en"),
     ) + "\n"
 
 
@@ -613,6 +619,12 @@ $urls
 
 ## 메뉴와 가격 (Menu — fixed prices, VAT included, 34 items)
 $menu
+
+## 자주 묻는 질문 (FAQ)
+$faq_ko
+
+## FAQ (English)
+$faq_en
 
 ## 공식 링크 (Official links)
 - 네이버 플레이스 (Naver Place): $naver_place
