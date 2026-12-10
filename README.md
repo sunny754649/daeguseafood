@@ -5,7 +5,9 @@
 5개 언어(한국어 · 영어 · 일본어 · 중국어 간체 · 중국어 번체) 페이지가 각각 따로 있고,
 검색 로봇과 AI 검색(ChatGPT · Perplexity 등)이 읽을 수 있도록 모든 내용이 HTML에 그대로 들어 있습니다.
 
-- 공식 주소: **`https://daeguseafood.com`** (Cloudflare Pages 프로젝트 `daeguseafood` · `www.daeguseafood.com`도 함께 연결)
+- 공식 주소: **`https://daeguseafood.com`** (Cloudflare Pages 프로젝트 `daeguseafood`)
+- `www.daeguseafood.com`도 연결되어 있지만, Cloudflare 리디렉션 규칙(`www → https://daeguseafood.com (301)`)이
+  경로와 쿼리를 유지한 채 루트 주소로 넘깁니다. 대표 주소는 항상 `https://daeguseafood.com` 하나입니다.
 - 매장 정보: 부산광역시 중구 자갈치해안로 57 1층 · 051-241-7245 · 매일 09:30–22:00
 
 ---
@@ -139,6 +141,11 @@ python3 build.py --base https://daeguseafood.com
    - **Build output directory**: `/` (저장소에 `site/daeguseafood` 폴더가 함께 있다면 Root directory를 `site/daeguseafood`로 지정)
 3. **Save and Deploy** → 배포가 끝나면 `https://daeguseafood.pages.dev` 주소가 나오고,
    사용자 지정 도메인을 붙이면 공식 주소 `https://daeguseafood.com`으로 열립니다.
+
+> 현재 프로젝트는 Git 연결 없이 **직접 업로드(자산 업로드)** 방식으로 배포되어 있습니다.
+> GitHub에 올리는 것만으로는 사이트가 바뀌지 않으니, 수정 후에는 `python3 build.py`로 다시 빌드하고
+> 대시보드 **배포 생성 → `work/daeguseafood-deploy.zip` 업로드 → 저장 및 배포** 순서로 올립니다.
+> (Git 저장소를 연결하면 그때부터 push만으로 자동 배포됩니다.)
 4. 이후 `data/site-data.json`이나 `assets/`, `images/`를 고쳐 GitHub에 올리기만 하면
    Cloudflare가 자동으로 다시 빌드해 몇 분 안에 사이트에 반영됩니다.
 
