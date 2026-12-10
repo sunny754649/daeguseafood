@@ -1,0 +1,4 @@
+# 네이버 서치어드바이저 소유확인 HTML 파일
+# Cloudflare Pages는 /파일.html 요청을 /파일 로 308 리디렉션한다.
+# 네이버는 정확한 주소에서 200 응답을 기대하므로, 이 경로만 200 프록시(rewrite)로 처리한다.
+/navercdaace2a798bcf51c6d0dda213857de9.html  /navercdaace2a798bcf51c6d0dda213857de9  200
