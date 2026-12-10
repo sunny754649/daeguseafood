@@ -1,4 +1,4 @@
-# 대구횟집 (Daegu Seafood Restaurant) — https://daeguseafood.pages.dev
+# 대구횟집 (Daegu Seafood Restaurant) — https://daeguseafood.com
 
 User-agent: *
 Allow: /
@@ -57,4 +57,4 @@ Allow: /
 User-agent: YandexBot
 Allow: /
 
-Sitemap: https://daeguseafood.pages.dev/sitemap.xml
+Sitemap: https://daeguseafood.com/sitemap.xml

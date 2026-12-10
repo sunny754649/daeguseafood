@@ -3,73 +3,73 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://daeguseafood.pages.dev/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://daeguseafood.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://daeguseafood.pages.dev/en/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://daeguseafood.pages.dev/ja/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daeguseafood.pages.dev/zh-cn/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daeguseafood.pages.dev/zh-tw/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeguseafood.pages.dev/"/>
+    <loc>https://daeguseafood.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeguseafood.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeguseafood.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://daeguseafood.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daeguseafood.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daeguseafood.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeguseafood.com/"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://daeguseafood.pages.dev/images/exterior.jpg</image:loc>
+      <image:loc>https://daeguseafood.com/images/exterior.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://daeguseafood.pages.dev/images/grilled-fish.jpg</image:loc>
+      <image:loc>https://daeguseafood.com/images/grilled-fish.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://daeguseafood.pages.dev/images/haemultang.jpg</image:loc>
+      <image:loc>https://daeguseafood.com/images/haemultang.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://daeguseafood.pages.dev/images/pajeon.jpg</image:loc>
+      <image:loc>https://daeguseafood.com/images/pajeon.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://daeguseafood.pages.dev/en/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://daeguseafood.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://daeguseafood.pages.dev/en/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://daeguseafood.pages.dev/ja/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daeguseafood.pages.dev/zh-cn/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daeguseafood.pages.dev/zh-tw/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeguseafood.pages.dev/"/>
+    <loc>https://daeguseafood.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeguseafood.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeguseafood.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://daeguseafood.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daeguseafood.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daeguseafood.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeguseafood.com/"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://daeguseafood.pages.dev/ja/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://daeguseafood.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://daeguseafood.pages.dev/en/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://daeguseafood.pages.dev/ja/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daeguseafood.pages.dev/zh-cn/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daeguseafood.pages.dev/zh-tw/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeguseafood.pages.dev/"/>
+    <loc>https://daeguseafood.com/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeguseafood.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeguseafood.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://daeguseafood.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daeguseafood.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daeguseafood.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeguseafood.com/"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://daeguseafood.pages.dev/zh-cn/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://daeguseafood.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://daeguseafood.pages.dev/en/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://daeguseafood.pages.dev/ja/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daeguseafood.pages.dev/zh-cn/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daeguseafood.pages.dev/zh-tw/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeguseafood.pages.dev/"/>
+    <loc>https://daeguseafood.com/zh-cn/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeguseafood.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeguseafood.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://daeguseafood.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daeguseafood.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daeguseafood.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeguseafood.com/"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://daeguseafood.pages.dev/zh-tw/</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://daeguseafood.pages.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://daeguseafood.pages.dev/en/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://daeguseafood.pages.dev/ja/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daeguseafood.pages.dev/zh-cn/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daeguseafood.pages.dev/zh-tw/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeguseafood.pages.dev/"/>
+    <loc>https://daeguseafood.com/zh-tw/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeguseafood.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeguseafood.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://daeguseafood.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://daeguseafood.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://daeguseafood.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeguseafood.com/"/>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

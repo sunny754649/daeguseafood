@@ -28,11 +28,11 @@
 - 무슬림 손님 선호 메뉴 / favourite dishes: 모둠생선구이, 해물탕, 해물파전, 장어구이.
 
 ## 다국어 페이지 (Language URLs)
-- ko: https://daeguseafood.pages.dev/ (한국어)
-- en: https://daeguseafood.pages.dev/en/ (English)
-- ja: https://daeguseafood.pages.dev/ja/ (日本語)
-- zh-Hans: https://daeguseafood.pages.dev/zh-cn/ (简体中文)
-- zh-Hant: https://daeguseafood.pages.dev/zh-tw/ (繁體中文)
+- ko: https://daeguseafood.com/ (한국어)
+- en: https://daeguseafood.com/en/ (English)
+- ja: https://daeguseafood.com/ja/ (日本語)
+- zh-Hans: https://daeguseafood.com/zh-cn/ (简体中文)
+- zh-Hant: https://daeguseafood.com/zh-tw/ (繁體中文)
 
 ## 메뉴와 가격 (Menu — fixed prices, VAT included, 34 items)
 - 대방어 (소) / Winter Yellowtail (S) — 100,000원

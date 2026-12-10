@@ -5,7 +5,7 @@
 5개 언어(한국어 · 영어 · 일본어 · 중국어 간체 · 중국어 번체) 페이지가 각각 따로 있고,
 검색 로봇과 AI 검색(ChatGPT · Perplexity 등)이 읽을 수 있도록 모든 내용이 HTML에 그대로 들어 있습니다.
 
-- 주소(배포 후): `https://daeguseafood.pages.dev` → 나중에 `https://daeguseafood.com`
+- 공식 주소: **`https://daeguseafood.com`** (Cloudflare Pages 프로젝트 `daeguseafood` · `www.daeguseafood.com`도 함께 연결)
 - 매장 정보: 부산광역시 중구 자갈치해안로 57 1층 · 051-241-7245 · 매일 09:30–22:00
 
 ---
@@ -137,7 +137,8 @@ python3 build.py --base https://daeguseafood.com
    - **Framework preset**: `None`
    - **Build command**: `python3 build.py`
    - **Build output directory**: `/` (저장소에 `site/daeguseafood` 폴더가 함께 있다면 Root directory를 `site/daeguseafood`로 지정)
-3. **Save and Deploy** → `https://<프로젝트이름>.pages.dev` 주소가 나옵니다.
+3. **Save and Deploy** → 배포가 끝나면 `https://daeguseafood.pages.dev` 주소가 나오고,
+   사용자 지정 도메인을 붙이면 공식 주소 `https://daeguseafood.com`으로 열립니다.
 4. 이후 `data/site-data.json`이나 `assets/`, `images/`를 고쳐 GitHub에 올리기만 하면
    Cloudflare가 자동으로 다시 빌드해 몇 분 안에 사이트에 반영됩니다.
 
@@ -147,21 +148,17 @@ Build command를 비우고 Build output directory만 `site/daeguseafood`로 지�
 
 ---
 
-## 5. `daeguseafood.com` 도메인 연결
+## 5. `daeguseafood.com` 도메인 (2026-12-10 연결 완료)
 
 1. Cloudflare Pages 프로젝트 → **Custom domains → Set up a domain**
 2. `daeguseafood.com`을 입력하고, 이어서 `www.daeguseafood.com`도 추가합니다.
 3. 도메인을 Cloudflare에서 구매했다면 DNS 레코드가 자동으로 만들어집니다.
    다른 업체에서 구매했다면 안내되는 CNAME 값을 그 업체 DNS에 넣습니다.
 4. 인증서가 발급되면(보통 몇 분) `https://daeguseafood.com`으로 접속됩니다.
-5. **마지막으로 주소를 바꿔 줍니다.**
-
-   ```bash
-   python3 build.py --base https://daeguseafood.com
-   ```
-
-   또는 `data/site-data.json`의 `site.baseUrl`을 `https://daeguseafood.com`으로 고친 뒤
-   `python3 build.py`를 실행합니다.
+5. **주소를 공식 도메인으로 맞춥니다.** 지금은 `data/site-data.json`의
+   `site.baseUrl`이 `https://daeguseafood.com`으로 되어 있으므로 `python3 build.py`만 실행하면 됩니다.
+   다른 주소로 임시 빌드하려면 `python3 build.py --base https://daeguseafood.pages.dev`처럼
+   `--base`를 줍니다.
    이 값이 `canonical`, `hreflang`, Open Graph, `sitemap.xml`, `llms.txt`, `robots.txt`에
    한꺼번에 반영됩니다.
 
