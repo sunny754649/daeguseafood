@@ -217,6 +217,11 @@ python3 -c "import xml.etree.ElementTree as ET; ET.parse('sitemap.xml'); print('
 
 ## 8. 기억해 둘 것
 
+- **검색엔진 소유확인 파일은 지우지 않습니다.** 네이버 서치어드바이저가 1년마다 다시 확인하므로
+  `navercdaace2a798bcf51c6d0dda213857de9.html`(루트, 67바이트)과 `index.html`의
+  `<meta name="naver-site-verification" …>` 태그를 그대로 둡니다. `build.py`는 이 파일을 건드리지 않습니다.
+- **`_redirects`의 한 줄은 지우지 않습니다.** Cloudflare Pages는 `/파일.html` 요청을 `/파일`로 308 리디렉션하는데,
+  네이버는 정확한 파일 주소에서 200을 기대합니다. 그래서 `_redirects`에서 그 주소만 200 프록시로 처리합니다.
 - **가격을 바꾸면 세 곳을 함께 고칩니다.** 네이버 스마트플레이스 메뉴, MUFKO 등록 정보, 이 웹사이트.
 - 무슬림 프렌들리 안내는 **"공식 할랄 인증 아님"** 문구를 빼지 않습니다. (MUFKO 등록 등급과 같은 내용)
 - 리뷰 이벤트(미니 해물파전·음료수)는 매장 QR 안내물로만 쓰고, 웹사이트에는 올리지 않습니다.
