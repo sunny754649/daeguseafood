@@ -1,5 +1,15 @@
 # 대구횟집 공식 웹사이트 (daeguseafood)
 
+> ⚠️ **2026-12-10 밤, 디자인 시안 C 최종본으로 교체되어 운영 중입니다.**
+> - 지금 페이지는 **`style.css`(루트)** 를 쓰는 완성된 정적 HTML이고, 사진·영상은 **`assets/`** 에 있습니다.
+> - **`python3 build.py`를 실행하지 마세요.** 이 스크립트는 구(아이보리·네이비 v2) 페이지를 다시 만들어
+>   `index.html`을 덮어씁니다. 문구·메뉴를 고칠 때는 HTML을 직접 고치세요.
+> - 아래 1~6번 설명 중 `data/site-data.json`·`build.py`·`assets/css`·`images/` 관련 부분은 **구버전 기준**입니다.
+>   현재 배포·수정 절차는 `work/redesign-proposals/deploy-c/DEPLOY-NOTES.md` 와
+>   `work/daeguseafood-final-evidence/deploy-c-2026-12-10.md` 를 봅니다.
+> - 배포는 Git 연결이 아니라 **직접 업로드(ZIP)** 방식입니다. `site/daeguseafood/`를 ZIP으로 묶어
+>   Cloudflare 대시보드 → Workers 및 Pages → `daeguseafood` → *배포 생성* 에 올립니다.
+
 부산 자갈치시장 **대구횟집**의 독립 정식 웹사이트입니다.
 순수 HTML · CSS · JavaScript 정적 사이트라서 특별한 서버나 프로그램 없이 어디서든 열립니다.
 5개 언어(한국어 · 영어 · 일본어 · 중국어 간체 · 중국어 번체) 페이지가 각각 따로 있고,
