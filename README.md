@@ -18,7 +18,7 @@
 - 공식 주소: **`https://daeguseafood.com`** (Cloudflare Pages 프로젝트 `daeguseafood`)
 - `www.daeguseafood.com`도 연결되어 있지만, Cloudflare 리디렉션 규칙(`www → https://daeguseafood.com (301)`)이
   경로와 쿼리를 유지한 채 루트 주소로 넘깁니다. 대표 주소는 항상 `https://daeguseafood.com` 하나입니다.
-- 매장 정보: 부산광역시 중구 자갈치해안로 57 1층 · 051-241-7245 · 매일 09:30–22:00
+- 매장 정보: 부산광역시 중구 자갈치해안로 57 1층 · 051-241-7245 · 매일 09:30–21:30
 
 ---
 

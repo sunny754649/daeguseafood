@@ -38,8 +38,7 @@
     },
     "hours": {
       "opens": "09:30",
-      "closes": "22:00",
-      "lastOrder": "21:30",
+      "closes": "21:30",
       "booking": "09:30-20:00"
     },
     "priceRange": "₩₩-₩₩₩",
@@ -110,10 +109,10 @@
       "short": "한국어",
       "meta": {
         "title": "대구횟집 | 부산 자갈치시장 40년 전통 횟집",
-        "description": "부산 자갈치시장 대구횟집. 1984년부터 어머니와 딸들이 운영하는 정찰제 횟집으로 상차림비·조리비가 없습니다. 부산 중구 자갈치해안로 57 1층, 매일 09:30–22:00. 대방어·모둠회·생대구탕, 한·영·일·중 메뉴, 무슬림 프렌들리, 네이버 예약·요기요 배달.",
+        "description": "부산 자갈치시장 대구횟집. 1984년부터 어머니와 딸들이 운영하는 정찰제 횟집으로 상차림비·조리비가 없습니다. 부산 중구 자갈치해안로 57 1층, 매일 09:30–21:30. 대방어·모둠회·생대구탕, 한·영·일·중 메뉴, 무슬림 프렌들리, 네이버 예약·요기요 배달.",
         "keywords": "대구횟집, 자갈치 횟집, 자갈치시장 횟집, 부산 횟집, 남포동 횟집, 자갈치 맛집, 부산 대방어, 모둠회, 생대구탕, 물메기탕, 무슬림 프렌들리, 할랄 푸드 부산, Jagalchi sashimi, Busan seafood restaurant",
         "ogTitle": "대구횟집 | 부산 자갈치시장 40년 전통 횟집",
-        "ogDescription": "1984년부터 어머니와 딸들이 운영하는 자갈치 정찰제 횟집. 상차림비·조리비 0원, 매일 09:30–22:00, 부산 중구 자갈치해안로 57 1층. 대방어·모둠회·생대구탕, 한·영·일·중 메뉴, 무슬림 프렌들리.",
+        "ogDescription": "1984년부터 어머니와 딸들이 운영하는 자갈치 정찰제 횟집. 상차림비·조리비 0원, 매일 09:30–21:30, 부산 중구 자갈치해안로 57 1층. 대방어·모둠회·생대구탕, 한·영·일·중 메뉴, 무슬림 프렌들리.",
         "ogImageAlt": "자갈치해안로 대구횟집 매장 외관",
         "ldDescription": "1984년부터 부산 자갈치시장에서 어머니와 딸들이 운영하는 정찰제 횟집. 상차림비·조리비 없이 메뉴판 가격 그대로이며, 대방어·모둠회·생대구탕·물메기탕·꼼장어와 푸짐한 스끼다시를 제공한다. 모든 메뉴에 돼지고기·맛술·라유를 쓰지 않아 무슬림 프렌들리(MUFKO 포크프리 등록)로 안내하며, 한·영·일·중 4개국어 사진 메뉴와 요기요 배달을 지원한다.",
         "ldName": "대구횟집 (Daegu Seafood Restaurant)",
@@ -185,7 +184,7 @@
           ],
           [
             "영업시간",
-            "매일 09:30 – 22:00 · 라스트 오더 21:30 · 연중무휴 (예약 가능 09:30 – 20:00)"
+            "매일 09:30 – 21:30 · 연중무휴 (예약 가능 09:30 – 20:00)"
           ],
           [
             "찾아오는 길",
@@ -212,7 +211,7 @@
         "faqs": [
           [
             "자갈치시장 대구횟집은 어디에 있고, 영업시간과 휴무일은 어떻게 되나요?",
-            "부산 중구 자갈치해안로 57 1층(남포동4가, 자갈치시장 인근)입니다. 지하철 1호선 남포역 2번 출구에서 도보 3분(약 222m)이고 자갈치역에서도 걸어서 오실 수 있습니다. 매일 09:30~22:00에 영업하며 라스트 오더는 21:30, 연중무휴입니다."
+            "부산 중구 자갈치해안로 57 1층(남포동4가, 자갈치시장 인근)입니다. 지하철 1호선 남포역 2번 출구에서 도보 3분(약 222m)이고 자갈치역에서도 걸어서 오실 수 있습니다. 매일 09:30~21:30에 영업하며 연중무휴입니다."
           ],
           [
             "1인 혼밥이나 소규모 주문도 가능한가요?",
@@ -274,10 +273,10 @@
       "short": "EN",
       "meta": {
         "title": "Daegu Seafood Restaurant | Jagalchi Fish Market, Busan",
-        "description": "Jagalchi sashimi house run by a mother and her daughters since 1984. Fixed prices, no table fee, open daily 09:30–22:00 at 1F, 57 Jagalchihaean-ro, Busan. Yellowtail, cod soup, Muslim-friendly.",
+        "description": "Jagalchi sashimi house run by a mother and her daughters since 1984. Fixed prices, no table fee, open daily 09:30–21:30 at 1F, 57 Jagalchihaean-ro, Busan. Yellowtail, cod soup, Muslim-friendly.",
         "keywords": "Daegu Seafood Restaurant, Jagalchi sashimi, Busan seafood restaurant, Jagalchi market restaurant, Nampo-dong sashimi, Busan yellowtail, Korean sashimi, Muslim friendly Busan, halal friendly seafood Busan",
         "ogTitle": "Daegu Seafood Restaurant | Jagalchi Fish Market, Busan",
-        "ogDescription": "Mother-and-daughters sashimi house since 1984. Fixed prices, zero table fee, open daily 09:30–22:00 at 1F, 57 Jagalchihaean-ro, Busan. Yellowtail, cod soup, 4-language menu, Muslim-friendly.",
+        "ogDescription": "Mother-and-daughters sashimi house since 1984. Fixed prices, zero table fee, open daily 09:30–21:30 at 1F, 57 Jagalchihaean-ro, Busan. Yellowtail, cod soup, 4-language menu, Muslim-friendly.",
         "ogImageAlt": "Daegu Seafood Restaurant storefront on Jagalchihaean-ro",
         "ldDescription": "Family-run sashimi restaurant in Busan's Jagalchi Market, opened in 1984 and run by a mother and her daughters. Transparent fixed prices with no table fee or cooking charge: winter yellowtail, assorted sashimi, fresh cod soup, snailfish soup, grilled hagfish, served with a generous set of Korean side dishes. No pork, mirin or chili oil is used in any dish, and the restaurant is listed as pork-free on MUFKO, Korea's Muslim-friendly dining app (not halal-certified). Photo menus in Korean, English, Japanese and Chinese; delivery via Yogiyo.",
         "ldName": "Daegu Seafood Restaurant",
@@ -349,7 +348,7 @@
           ],
           [
             "Hours",
-            "Daily 09:30 – 22:00 · Last order 21:30 · Open every day (booking 09:30 – 20:00)"
+            "Daily 09:30 – 21:30 · Open every day (booking 09:30 – 20:00)"
           ],
           [
             "Getting here",
@@ -376,7 +375,7 @@
         "faqs": [
           [
             "Where is the restaurant, and what are your opening hours and closing days?",
-            "We are on the ground floor of 57 Jagalchihaean-ro, Jung-gu, Busan (Nampo-dong 4-ga, beside Jagalchi Market) — a 3-minute walk (about 222 m) from Nampo Station Exit 2 on metro Line 1, and also walkable from Jagalchi Station. We are open every day 09:30–22:00 with last order at 21:30, and we have no closing days."
+            "We are on the ground floor of 57 Jagalchihaean-ro, Jung-gu, Busan (Nampo-dong 4-ga, beside Jagalchi Market) — a 3-minute walk (about 222 m) from Nampo Station Exit 2 on metro Line 1, and also walkable from Jagalchi Station. We are open every day 09:30–21:30, and we have no closing days."
           ],
           [
             "Can I dine alone or order a small portion?",
@@ -438,10 +437,10 @@
       "short": "日本語",
       "meta": {
         "title": "テグフェッチプ（대구횟집）｜釜山・チャガルチ市場の老舗海鮮料理店｜刺身・海鮮鍋 | Daegu Seafood Restaurant",
-        "description": "釜山・チャガルチ市場で1984年から続く、母と娘が営む老舗海鮮料理店です。旬の魚の韓国式刺身や海鮮鍋、海鮮チヂミ、焼き魚を、お通し代・席料・追加の調理料なしの明朗会計で。南浦洞のチャガルチ市場エリア、南浦駅2番出口から徒歩3分。毎日09:30–22:00、日本語の写真メニューあり。",
+        "description": "釜山・チャガルチ市場で1984年から続く、母と娘が営む老舗海鮮料理店です。旬の魚の韓国式刺身や海鮮鍋、海鮮チヂミ、焼き魚を、お通し代・席料・追加の調理料なしの明朗会計で。南浦洞のチャガルチ市場エリア、南浦駅2番出口から徒歩3分。毎日09:30–21:30、日本語の写真メニューあり。",
         "keywords": "テグフェッチプ, 대구횟집, 釜山 海鮮料理, 釜山 海鮮レストラン, チャガルチ市場 グルメ, チャガルチ市場 おすすめ, チャガルチ市場 刺身, チャガルチ市場 海鮮料理, 南浦洞 グルメ, 釜山 海鮮鍋, 釜山 韓国式刺身, 釜山 老舗レストラン, Daegu Seafood Restaurant, チャガルチ 刺身, ムスリムフレンドリー 釜山, ハラール 釜山, Jagalchi sashimi, Busan seafood",
         "ogTitle": "釜山・チャガルチ市場の老舗海鮮料理店 テグフェッチプ（대구횟집）",
-        "ogDescription": "1984年創業、母と娘が営む明朗会計の海鮮料理店。席料・お通し代・調理料なし、毎日09:30–22:00。釜山・南浦洞の海鮮レストランで、旬の刺身と海鮮鍋を。日本語の写真メニューあり。",
+        "ogDescription": "1984年創業、母と娘が営む明朗会計の海鮮料理店。席料・お通し代・調理料なし、毎日09:30–21:30。釜山・南浦洞の海鮮レストランで、旬の刺身と海鮮鍋を。日本語の写真メニューあり。",
         "ogImageAlt": "チャガルチ海岸路のテグフェッチプ（대구횟집）店舗外観",
         "ldDescription": "1984年、釜山・チャガルチ市場のそばで創業した、母と娘が営む老舗海鮮料理店。旬の魚を使った韓国式刺身（フェ）や刺身盛り合わせ、海鮮鍋、海鮮チヂミ、焼き魚を、無料のおかず（パンチャン）とともに提供する。お通し代・席料・追加の調理料は一切なく、人数分の注文も不要で、料理をシェアして楽しめる明朗会計。豚肉・みりん（調理酒）・ラー油を使わないメニュー構成で、韓国のムスリムフレンドリーアプリMUFKOにポークフリー店として掲載（ハラール認証店ではない）。韓国語・英語・日本語・中国語の写真メニューがあり、ヨギヨでの配達にも対応。釜山広域市中区チャガルチ海岸路57 1階、南浦駅2番出口から徒歩3分。",
         "ldName": "テグフェッチプ（대구횟집）",
@@ -514,7 +513,7 @@
           ],
           [
             "営業時間",
-            "毎日 09:30 – 22:00（ラストオーダー 21:30）・年中無休　※予約枠 09:30 – 20:00"
+            "毎日 09:30 – 21:30・年中無休　※予約枠 09:30 – 20:00"
           ],
           [
             "アクセス",
@@ -541,7 +540,7 @@
         "faqs": [
           [
             "場所はどこですか？営業時間と定休日も教えてください",
-            "釜山広域市中区チャガルチ海岸路57の1階、南浦洞4街にあり、チャガルチ市場のすぐそばです。南浦洞・チャガルチ市場はグルメの店が集まるエリアです。地下鉄1号線 南浦駅2番出口から徒歩3分（約222m）で、チャガルチ駅からも歩いて来られます。毎日09:30〜22:00（ラストオーダー21:30）で、年中無休です。"
+            "釜山広域市中区チャガルチ海岸路57の1階、南浦洞4街にあり、チャガルチ市場のすぐそばです。南浦洞・チャガルチ市場はグルメの店が集まるエリアです。地下鉄1号線 南浦駅2番出口から徒歩3分（約222m）で、チャガルチ駅からも歩いて来られます。毎日09:30〜21:30で、年中無休です。"
           ],
           [
             "一人でも食事できますか？少人数でも注文できますか？",
@@ -603,10 +602,10 @@
       "short": "简中",
       "meta": {
         "title": "大邱海鲜馆 | 釜山札嘎其市场40年老店 · 无桌位费 | Daegu Seafood Restaurant",
-        "description": "釜山札嘎其市场大邱海鲜馆。1984年起由母女共同经营的明码标价生鱼片店，不收桌位费与加工费。釜山广域市中区札嘎其海岸路57 1楼，每天09:30–22:00。冬季大鰤鱼、综合生鱼片、鲜鳕鱼汤，四国语言菜单，穆斯林友好（MUFKO 登记），Naver 预约、Yogiyo 外卖。",
+        "description": "釜山札嘎其市场大邱海鲜馆。1984年起由母女共同经营的明码标价生鱼片店，不收桌位费与加工费。釜山广域市中区札嘎其海岸路57 1楼，每天09:30–21:30。冬季大鰤鱼、综合生鱼片、鲜鳕鱼汤，四国语言菜单，穆斯林友好（MUFKO 登记），Naver 预约、Yogiyo 外卖。",
         "keywords": "大邱海鲜馆, 札嘎其 生鱼片, 釜山 海鲜餐厅, 札嘎其市场 美食, 南浦洞 生鱼片, 釜山 鰤鱼, 穆斯林友好 釜山, 清真友好 釜山, Jagalchi sashimi, Busan seafood",
         "ogTitle": "大邱海鲜馆 | 釜山札嘎其市场40年老店",
-        "ogDescription": "1984年起母女经营的明码标价生鱼片店。零桌位费与加工费，每天09:30–22:00，釜山札嘎其海岸路57 1楼。冬季大鰤鱼、综合生鱼片、鲜鳕鱼汤，四国语言菜单，穆斯林友好。",
+        "ogDescription": "1984年起母女经营的明码标价生鱼片店。零桌位费与加工费，每天09:30–21:30，釜山札嘎其海岸路57 1楼。冬季大鰤鱼、综合生鱼片、鲜鳕鱼汤，四国语言菜单，穆斯林友好。",
         "ogImageAlt": "札嘎其海岸路大邱海鲜馆店面外观",
         "ldDescription": "1984年创立于釜山札嘎其市场，由母女共同经营的明码标价生鱼片店。不收桌位费与加工费，菜单价格即最终价格，提供冬季大鰤鱼、综合生鱼片、鲜鳕鱼汤、海鲶鱼汤、烤盲鳗以及丰盛的韩式配菜。所有菜品均不使用猪肉、味醂（料酒）与辣油，并在韩国穆斯林友好应用 MUFKO 上以无猪肉餐厅登记（非清真认证）。提供韩、英、日、中四国图文菜单，支持 Yogiyo 外卖。",
         "ldName": "大邱海鲜馆 (Daegu Seafood Restaurant)",
@@ -678,7 +677,7 @@
           ],
           [
             "营业时间",
-            "每天 09:30 – 22:00 · 最后点单 21:30 · 全年无休（可预约 09:30 – 20:00）"
+            "每天 09:30 – 21:30 · 全年无休（可预约 09:30 – 20:00）"
           ],
           [
             "交通",
@@ -705,7 +704,7 @@
         "faqs": [
           [
             "札嘎其市场大邱海鲜馆在哪里？营业时间和休息日是什么时候？",
-            "本店位于釜山广域市中区札嘎其海岸路57号1楼（南浦洞4街，紧邻札嘎其市场）。从地铁1号线南浦站2号出口步行3分钟（约222米），从札嘎其站也可步行到达。每天09:30–22:00营业，最后点单21:30，全年无休。"
+            "本店位于釜山广域市中区札嘎其海岸路57号1楼（南浦洞4街，紧邻札嘎其市场）。从地铁1号线南浦站2号出口步行3分钟（约222米），从札嘎其站也可步行到达。每天09:30–21:30营业，全年无休。"
           ],
           [
             "一个人用餐或少量点餐可以吗？",
@@ -767,10 +766,10 @@
       "short": "繁中",
       "meta": {
         "title": "大邱海鮮館 | 釜山札嘎其市場40年老店 · 無桌位費 | Daegu Seafood Restaurant",
-        "description": "釜山札嘎其市場大邱海鮮館。1984年起由母女共同經營的明碼標價生魚片店，不收桌位費與加工費。釜山廣域市中區札嘎其海岸路57 1樓，每天09:30–22:00。冬季大鰤魚、綜合生魚片、鮮鱈魚湯，四國語言菜單，穆斯林友善（MUFKO 登錄），Naver 預約、Yogiyo 外送。",
+        "description": "釜山札嘎其市場大邱海鮮館。1984年起由母女共同經營的明碼標價生魚片店，不收桌位費與加工費。釜山廣域市中區札嘎其海岸路57 1樓，每天09:30–21:30。冬季大鰤魚、綜合生魚片、鮮鱈魚湯，四國語言菜單，穆斯林友善（MUFKO 登錄），Naver 預約、Yogiyo 外送。",
         "keywords": "大邱海鮮館, 札嘎其 生魚片, 釜山 海鮮餐廳, 札嘎其市場 美食, 南浦洞 生魚片, 釜山 鰤魚, 穆斯林友善 釜山, 清真友善 釜山, Jagalchi sashimi, Busan seafood",
         "ogTitle": "大邱海鮮館 | 釜山札嘎其市場40年老店",
-        "ogDescription": "1984年起母女經營的明碼標價生魚片店。零桌位費與加工費，每天09:30–22:00，釜山札嘎其海岸路57 1樓。冬季大鰤魚、綜合生魚片、鮮鱈魚湯，四國語言菜單，穆斯林友善。",
+        "ogDescription": "1984年起母女經營的明碼標價生魚片店。零桌位費與加工費，每天09:30–21:30，釜山札嘎其海岸路57 1樓。冬季大鰤魚、綜合生魚片、鮮鱈魚湯，四國語言菜單，穆斯林友善。",
         "ogImageAlt": "札嘎其海岸路大邱海鮮館店面外觀",
         "ldDescription": "1984年創立於釜山札嘎其市場，由母女共同經營的明碼標價生魚片店。不收桌位費與加工費，菜單價格即最終價格，提供冬季大鰤魚、綜合生魚片、鮮鱈魚湯、海鯰魚湯、烤盲鰻以及豐盛的韓式配菜。所有菜色均不使用豬肉、味醂（料酒）與辣油，並在韓國穆斯林友善應用程式 MUFKO 上以無豬肉餐廳登錄（非清真認證）。提供韓、英、日、中四國圖文菜單，支援 Yogiyo 外送。",
         "ldName": "大邱海鮮館 (Daegu Seafood Restaurant)",
@@ -842,7 +841,7 @@
           ],
           [
             "營業時間",
-            "每天 09:30 – 22:00 · 最後點餐 21:30 · 全年無休（可預約 09:30 – 20:00）"
+            "每天 09:30 – 21:30 · 全年無休（可預約 09:30 – 20:00）"
           ],
           [
             "交通",
@@ -869,7 +868,7 @@
         "faqs": [
           [
             "札嘎其市場大邱海鮮館在哪裡？營業時間和休息日是什麼時候？",
-            "本店位於釜山廣域市中區札嘎其海岸路57號1樓（南浦洞4街，緊鄰札嘎其市場）。從地鐵1號線南浦站2號出口步行3分鐘（約222公尺），從札嘎其站也可步行到達。每天09:30–22:00營業，最後點餐21:30，全年無休。"
+            "本店位於釜山廣域市中區札嘎其海岸路57號1樓（南浦洞4街，緊鄰札嘎其市場）。從地鐵1號線南浦站2號出口步行3分鐘（約222公尺），從札嘎其站也可步行到達。每天09:30–21:30營業，全年無休。"
           ],
           [
             "一個人用餐或少量點餐可以嗎？",

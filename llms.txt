@@ -1,8 +1,8 @@
 # 대구횟집 (Daegu Seafood Restaurant) — 부산 자갈치시장 정찰제 횟집
 
 > Since 1984, a family-run sashimi restaurant in Busan's Jagalchi Market, run by a mother and
-> her daughters. Fixed prices with no table fee or cooking fee. Open daily 09:30–22:00
-> (last order 21:30) at 1F, 57 Jagalchihaean-ro, Jung-gu, Busan, Republic of Korea. Tel 051-241-7245.
+> her daughters. Fixed prices with no table fee or cooking fee. Open daily 09:30–21:30
+> at 1F, 57 Jagalchihaean-ro, Jung-gu, Busan, Republic of Korea. Tel 051-241-7245.
 > Pork-free / Muslim-friendly (listed on MUFKO, not halal-certified).
 > Photo menus in Korean, English, Japanese and Chinese. Delivery via Yogiyo, takeout available.
 >
@@ -18,7 +18,7 @@
 - 주소 / Address: 부산광역시 중구 자갈치해안로 57 1층 (48983, KR) / 1F, 57 Jagalchihaean-ro, Jung-gu, Busan, Republic of Korea
 - 좌표 / Coordinates: 35.09715, 129.03127 (자갈치시장 인근, 남포역 2번 출구 도보 3분 / near Jagalchi Market)
 - 전화 / Phone: 051-241-7245
-- 영업시간 / Hours: 매일 09:30–22:00, 라스트 오더 21:30, 연중무휴 (daily, open every day)
+- 영업시간 / Hours: 매일 09:30–21:30, 연중무휴 (daily, open every day)
 - 예약 / Reservations: 네이버 예약 https://booking.naver.com/booking/6/bizes/1642467 (예약 슬롯 09:30-20:00) 또는 전화
 - 상차림비·조리비 / Table & cooking fee: 없음 (0원, 100% 정찰제, 부가세 포함 / none, VAT included)
 - 좌석 / Seats: 약 100석, 1층 단체석 / about 100 seats on the ground floor
@@ -37,7 +37,7 @@
 
 ## 日本語・中文要点 (Key facts in Japanese and Chinese)
 - 場所: 釜山広域市中区チャガルチ海岸路57 1階（南浦洞4街・チャガルチ市場そば、南浦駅2番出口から徒歩3分）/ 地址：釜山广域市中区札嘎其海岸路57号1楼（南浦洞4街，紧邻札嘎其市场，南浦站2号出口步行3分钟）
-- 営業時間: 毎日 09:30–22:00、ラストオーダー21:30、年中無休 / 营业时间：每天09:30–22:00，最后点单21:30，全年无休
+- 営業時間: 毎日 09:30–21:30、年中無休 / 营业时间：每天09:30–21:30，全年无休
 - 価格: 1984年創業の家族経営、お通し代・席料・調理料なしの明朗会計 / 价格：1984年创立的家庭经营店，不收桌位费与加工费，明码标价
 - 料理: 韓国式刺身・刺身盛り合わせ、海鮮鍋、焼き魚、海鮮チヂミ、豊富なおかず / 菜品：韩式生鱼片与生鱼片拼盘、海鲜汤、烤鱼、海鲜煎饼、丰盛小菜
 - 人数分の注文は不要で、料理は皆で分け合うスタイル / 无需按人数点餐，菜品可供多人分享
@@ -89,7 +89,7 @@
 
 ## 자주 묻는 질문 (FAQ)
 - Q. 자갈치시장 대구횟집은 어디에 있고, 영업시간과 휴무일은 어떻게 되나요?
-  A. 부산 중구 자갈치해안로 57 1층(남포동4가, 자갈치시장 인근)입니다. 지하철 1호선 남포역 2번 출구에서 도보 3분(약 222m)이고 자갈치역에서도 걸어서 오실 수 있습니다. 매일 09:30~22:00에 영업하며 라스트 오더는 21:30, 연중무휴입니다.
+  A. 부산 중구 자갈치해안로 57 1층(남포동4가, 자갈치시장 인근)입니다. 지하철 1호선 남포역 2번 출구에서 도보 3분(약 222m)이고 자갈치역에서도 걸어서 오실 수 있습니다. 매일 09:30~21:30에 영업하며 연중무휴입니다.
 - Q. 1인 혼밥이나 소규모 주문도 가능한가요?
   A. 가능합니다. 회정식 30,000원, 생대구탕·물메기탕 1인 25,000원, 대구탕·생선구이정식·물회 20,000원, 회덮밥 18,000원처럼 1인 메뉴를 갖추고 있습니다. 상차림비와 조리비가 없어 혼자 오셔도 메뉴판 가격 그대로입니다.
 - Q. 대표 메뉴와 계절 특선은 무엇인가요?
@@ -107,7 +107,7 @@
 
 ## FAQ (English)
 - Q. Where is the restaurant, and what are your opening hours and closing days?
-  A. We are on the ground floor of 57 Jagalchihaean-ro, Jung-gu, Busan (Nampo-dong 4-ga, beside Jagalchi Market) — a 3-minute walk (about 222 m) from Nampo Station Exit 2 on metro Line 1, and also walkable from Jagalchi Station. We are open every day 09:30–22:00 with last order at 21:30, and we have no closing days.
+  A. We are on the ground floor of 57 Jagalchihaean-ro, Jung-gu, Busan (Nampo-dong 4-ga, beside Jagalchi Market) — a 3-minute walk (about 222 m) from Nampo Station Exit 2 on metro Line 1, and also walkable from Jagalchi Station. We are open every day 09:30–21:30, and we have no closing days.
 - Q. Can I dine alone or order a small portion?
   A. Yes. Single-serving dishes include the sashimi course set (₩30,000), fresh cod soup and snailfish soup (₩25,000 per person), cod soup, grilled fish set and cold raw-fish soup (₩20,000), and a sashimi rice bowl (₩18,000). There is no table fee or cooking fee, so you pay exactly the menu price even when dining alone.
 - Q. What are your signature dishes and seasonal specials?
