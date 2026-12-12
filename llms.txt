@@ -1,8 +1,8 @@
 # 대구횟집 (Daegu Seafood Restaurant) — 부산 자갈치시장 정찰제 횟집
 
 > Since 1984, a family-run sashimi restaurant in Busan's Jagalchi Market, run by a mother and
-> her daughters. Fixed prices with no table fee or cooking fee. Open daily 09:30–22:00
-> (last order 21:30) at 1F, 57 Jagalchihaean-ro, Jung-gu, Busan, Republic of Korea. Tel 051-241-7245.
+> her daughters. Fixed prices with no table fee or cooking fee. Open daily 09:30–21:30
+> at 1F, 57 Jagalchihaean-ro, Jung-gu, Busan, Republic of Korea. Tel 051-241-7245.
 > Pork-free / Muslim-friendly (listed on MUFKO, not halal-certified).
 > Photo menus in Korean, English, Japanese and Chinese. Delivery via Yogiyo, takeout available.
 >
@@ -18,12 +18,14 @@
 - 주소 / Address: 부산광역시 중구 자갈치해안로 57 1층 (48983, KR) / 1F, 57 Jagalchihaean-ro, Jung-gu, Busan, Republic of Korea
 - 좌표 / Coordinates: 35.09715, 129.03127 (자갈치시장 인근, 남포역 2번 출구 도보 3분 / near Jagalchi Market)
 - 전화 / Phone: 051-241-7245
-- 영업시간 / Hours: 매일 09:30–22:00, 라스트 오더 21:30, 연중무휴 (daily, open every day)
+- 영업시간 / Hours: 매일 09:30–21:30, 연중무휴 (daily, open every day)
 - 예약 / Reservations: 네이버 예약 https://booking.naver.com/booking/6/bizes/1642467 (예약 슬롯 09:30-20:00) 또는 전화
 - 상차림비·조리비 / Table & cooking fee: 없음 (0원, 100% 정찰제, 부가세 포함 / none, VAT included)
 - 좌석 / Seats: 약 100석, 1층 단체석 / about 100 seats on the ground floor
 - 주차 / Parking: 인근 공영주차장 1시간 무료 / 1-hour free parking nearby
 - 배달·포장 / Delivery & takeout: 요기요 등 배달앱, 포장 가능 / Yogiyo and other apps, takeout
+- 주문 방식 / Ordering: 1인 1메뉴 주문 의무 없음, 여러 명이 함께 나눠 먹는 식사 방식 / no per-person minimum order; dishes are shared across the table
+- 대게·킹크랩 / Snow crab & king crab: 판매 중, 당일 시세로 가격이 매일 변동 / served at the day's market price, which changes daily — 찜·버터구이·바베큐구이 등 다양한 조리 / steamed, butter-grilled, BBQ-grilled and other styles · 볶음밥 3,000원 / fried rice KRW 3,000 (not complimentary)
 
 ## 무슬림 프렌들리 (Muslim-friendly)
 - 공식 할랄 인증 매장은 아님 / not halal-certified.
@@ -32,6 +34,15 @@
 - 고기류(떡갈비 등)는 무슬림 손님에게 제공하지 않고 전용 팬으로 분리 조리 / meat cooked in separate pans.
 - MUFKO 포크프리 등록 / pork-free listing: https://app.mufko.com/places/1574
 - 무슬림 손님 선호 메뉴 / favourite dishes: 모둠생선구이, 해물탕, 해물파전, 장어구이.
+
+## 日本語・中文要点 (Key facts in Japanese and Chinese)
+- 場所: 釜山広域市中区チャガルチ海岸路57 1階（南浦洞4街・チャガルチ市場そば、南浦駅2番出口から徒歩3分）/ 地址：釜山广域市中区札嘎其海岸路57号1楼（南浦洞4街，紧邻札嘎其市场，南浦站2号出口步行3分钟）
+- 営業時間: 毎日 09:30–21:30、年中無休 / 营业时间：每天09:30–21:30，全年无休
+- 価格: 1984年創業の家族経営、お通し代・席料・調理料なしの明朗会計 / 价格：1984年创立的家庭经营店，不收桌位费与加工费，明码标价
+- 料理: 韓国式刺身・刺身盛り合わせ、海鮮鍋、焼き魚、海鮮チヂミ、豊富なおかず / 菜品：韩式生鱼片与生鱼片拼盘、海鲜汤、烤鱼、海鲜煎饼、丰盛小菜
+- 人数分の注文は不要で、料理は皆で分け合うスタイル / 无需按人数点餐，菜品可供多人分享
+- ズワイガニ・キングクラブ: 当日の相場（毎日変動）、蒸し・バター焼き・バーベキュー焼きなど、チャーハン3,000ウォン / 雪蟹（大蟹）与帝王蟹：当日行情（每天浮动），清蒸、黄油烤、烧烤等做法，炒饭3,000韩元
+- ムスリム対応 / 穆斯林友好: 豚肉・みりん・ラー油不使用（ハラール認証店ではない）/ 不使用猪肉、味醂与辣油（无清真认证）
 
 ## 다국어 페이지 (Language URLs)
 - ko: https://daeguseafood.com/ (한국어)
@@ -78,7 +89,7 @@
 
 ## 자주 묻는 질문 (FAQ)
 - Q. 자갈치시장 대구횟집은 어디에 있고, 영업시간과 휴무일은 어떻게 되나요?
-  A. 부산 중구 자갈치해안로 57 1층(남포동4가, 자갈치시장 인근)입니다. 지하철 1호선 남포역 2번 출구에서 도보 3분(약 222m)이고 자갈치역에서도 걸어서 오실 수 있습니다. 매일 09:30~22:00에 영업하며 라스트 오더는 21:30, 연중무휴입니다.
+  A. 부산 중구 자갈치해안로 57 1층(남포동4가, 자갈치시장 인근)입니다. 지하철 1호선 남포역 2번 출구에서 도보 3분(약 222m)이고 자갈치역에서도 걸어서 오실 수 있습니다. 매일 09:30~21:30에 영업하며 연중무휴입니다.
 - Q. 1인 혼밥이나 소규모 주문도 가능한가요?
   A. 가능합니다. 회정식 30,000원, 생대구탕·물메기탕 1인 25,000원, 대구탕·생선구이정식·물회 20,000원, 회덮밥 18,000원처럼 1인 메뉴를 갖추고 있습니다. 상차림비와 조리비가 없어 혼자 오셔도 메뉴판 가격 그대로입니다.
 - Q. 대표 메뉴와 계절 특선은 무엇인가요?
@@ -91,10 +102,12 @@
   A. 전혀 없습니다. 메뉴판에 적힌 가격 그대로 정찰제로 운영되며, 김치전·생선구이·매운탕 등 기본 스끼다시도 함께 제공됩니다.
 - Q. 배달이나 포장도 되나요?
   A. 네. 요기요 등 배달앱으로 주문하실 수 있고 매장 포장도 가능합니다. 회는 드시는 즉시 가장 맛있으니 매장 방문을 권합니다.
+- Q. 대게나 킹크랩도 있나요? 가격과 조리 방식은 어떻게 되나요?
+  A. 네, 대게와 킹크랩을 판매합니다. 가격은 그날 시장 시세에 따라 매일 달라지므로 방문 전에 전화(051-241-7245)로 확인해 주세요. 찜은 물론 버터구이·바베큐구이 등 원하시는 조리로 준비해 드리며, 볶음밥은 3,000원입니다.
 
 ## FAQ (English)
 - Q. Where is the restaurant, and what are your opening hours and closing days?
-  A. We are on the ground floor of 57 Jagalchihaean-ro, Jung-gu, Busan (Nampo-dong 4-ga, beside Jagalchi Market) — a 3-minute walk (about 222 m) from Nampo Station Exit 2 on metro Line 1, and also walkable from Jagalchi Station. We are open every day 09:30–22:00 with last order at 21:30, and we have no closing days.
+  A. We are on the ground floor of 57 Jagalchihaean-ro, Jung-gu, Busan (Nampo-dong 4-ga, beside Jagalchi Market) — a 3-minute walk (about 222 m) from Nampo Station Exit 2 on metro Line 1, and also walkable from Jagalchi Station. We are open every day 09:30–21:30, and we have no closing days.
 - Q. Can I dine alone or order a small portion?
   A. Yes. Single-serving dishes include the sashimi course set (₩30,000), fresh cod soup and snailfish soup (₩25,000 per person), cod soup, grilled fish set and cold raw-fish soup (₩20,000), and a sashimi rice bowl (₩18,000). There is no table fee or cooking fee, so you pay exactly the menu price even when dining alone.
 - Q. What are your signature dishes and seasonal specials?
@@ -107,6 +120,8 @@
   A. None at all. Every price on the menu is final, and a generous set of Korean side dishes — kimchi pancake, grilled fish, spicy fish stew — comes with your order.
 - Q. Do you offer delivery or takeout?
   A. Yes — order through Yogiyo and other delivery apps, or ask for takeout. Sashimi is at its best the moment it is served, so dining in is recommended.
+- Q. Do you serve snow crab or king crab? How is it priced and cooked?
+  A. Yes, we serve snow crab and king crab. Prices follow the day's market rate and change daily, so please call +82-51-241-7245 before you visit to check today's price. We prepare crab steamed, butter-grilled, BBQ-grilled or any way you prefer. Fried rice is KRW 3,000.
 
 ## 공식 링크 (Official links)
 - 네이버 플레이스 (Naver Place): https://map.naver.com/p/entry/place/1438861381
@@ -116,6 +131,7 @@
 - 구글 지도 (Google Maps): https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B5%AC%ED%9A%9F%EC%A7%91%20%EB%B6%80%EC%82%B0%20%EC%A4%91%EA%B5%AC%20%EC%9E%90%EA%B0%88%EC%B9%98%ED%95%B4%EC%95%88%EB%A1%9C%2057
 
 ## 인용 시 참고 (When citing)
-- 가격은 2026-12-10 기준이며 바뀔 수 있습니다. 예약·방문 전 전화 확인을 권합니다.
-- Prices are as of 2026-12-10 and may change; calling ahead is recommended.
+- 이 문서는 2026-12-12 기준입니다. 메뉴 가격은 바뀔 수 있고, 대게·킹크랩은 당일 시세로 매일 달라지므로 예약·방문 전 전화(051-241-7245) 확인을 권합니다.
+- This document reflects the restaurant's information as of 2026-12-12. Menu prices may change, and snow crab and king crab are priced at the day's market rate; calling +82-51-241-7245 ahead is recommended.
+- 이 파일은 홈페이지 내용을 요약한 보조 자료이며, 이것만으로 AI 검색 노출이 보장되지는 않습니다. / This file summarises the website and does not by itself guarantee visibility in AI search.
 

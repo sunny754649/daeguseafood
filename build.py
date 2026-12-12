@@ -567,7 +567,7 @@ def render_llms(data: dict, base: str) -> str:
         address_en=site["address"]["full_en"],
         postal=site["address"]["postalCode"],
         country=site["address"]["country"],
-        opens=hours["opens"], closes=hours["closes"], last_order=hours["lastOrder"],
+        opens=hours["opens"], closes=hours["closes"],
         booking_window=hours["booking"],
         phone=site["phone"]["display"],
         founded=site["founded"],
@@ -589,7 +589,7 @@ LLMS_TEMPLATE = Template("""# $title — 부산 자갈치시장 정찰제 횟집
 
 > Since $founded, a family-run sashimi restaurant in Busan's Jagalchi Market, run by a mother and
 > her daughters. Fixed prices with no table fee or cooking fee. Open daily $opens–$closes
-> (last order $last_order) at $address_en. Tel $phone.
+> at $address_en. Tel $phone.
 > Pork-free / Muslim-friendly (listed on MUFKO, not halal-certified).
 > Photo menus in Korean, English, Japanese and Chinese. Delivery via Yogiyo, takeout available.
 
@@ -599,7 +599,7 @@ LLMS_TEMPLATE = Template("""# $title — 부산 자갈치시장 정찰제 횟집
 - 주소 / Address: $address ($postal, $country) / $address_en
 - 좌표 / Coordinates: $lat, $lng (자갈치시장 인근, 남포역 2번 출구 도보 3분 / near Jagalchi Market)
 - 전화 / Phone: $phone
-- 영업시간 / Hours: 매일 $opens–$closes, 라스트 오더 $last_order, 연중무휴 (daily, open every day)
+- 영업시간 / Hours: 매일 $opens–$closes, 연중무휴 (daily, open every day)
 - 예약 / Reservations: 네이버 예약 $booking_url (예약 슬롯 $booking_window) 또는 전화
 - 상차림비·조리비 / Table & cooking fee: 없음 (0원, 100% 정찰제, 부가세 포함 / none, VAT included)
 - 좌석 / Seats: 약 100석, 1층 단체석 / about 100 seats on the ground floor
