@@ -69,6 +69,111 @@
   color: var(--muted);
 }
 
+/* ---------- 글쓴이·업데이트 (2026-12-14 rev2) ---------- */
+.gd-byline {
+  margin-top: 14px;
+  font-family: var(--gothic);
+  font-size: 11.5px;
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+  color: var(--muted);
+}
+.gd-byline b { font-weight: 600; color: var(--gold-text); }
+
+/* ---------- 1984 · 가족 운영 (2026-12-14 rev2) ---------- */
+.gd-about {
+  display: grid;
+  grid-template-columns: minmax(0, 0.62fr) minmax(0, 1.38fr);
+  align-items: center;
+  gap: clamp(20px, 3.6vw, 54px);
+  padding: clamp(26px, 3.6vw, 46px) var(--pad);
+  background: var(--ivory-deep);
+}
+.gd-about-media { margin: 0; }
+.gd-about-media img {
+  display: block;
+  width: 100%;
+  height: clamp(210px, 26vw, 320px);
+  object-fit: cover;
+  object-position: center 35%;
+}
+.gd-about-media figcaption {
+  margin-top: 8px;
+  font-family: var(--gothic);
+  font-size: 10.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.gd-about-label {
+  font-family: var(--sans);
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  color: var(--gold-text);
+}
+.gd-about-copy h2 {
+  margin: 8px 0 clamp(10px, 1.4vw, 16px);
+  font-family: var(--ko);
+  font-size: clamp(21px, 2.1vw, 30px);
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.gd-about-copy > p {
+  max-width: 44em;
+  font-size: clamp(14px, 1.05vw, 15.5px);
+  line-height: 1.95;
+  color: var(--text);
+}
+.gd-about-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px clamp(14px, 2vw, 26px);
+  margin: clamp(14px, 1.8vw, 20px) 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line-strong);
+}
+.gd-about-list li {
+  padding-top: 10px;
+  border-top: 1px solid transparent;
+}
+.gd-about-list b {
+  display: block;
+  margin-bottom: 3px;
+  font-family: var(--gothic);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.gd-about-list span {
+  display: block;
+  font-family: var(--gothic);
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* ---------- 본문 사진 (2026-12-14 rev2) ---------- */
+.gd-fig {
+  max-width: 50em;
+  margin: clamp(22px, 3vw, 32px) 0 0;
+}
+.gd-fig img {
+  display: block;
+  width: 100%;
+  height: clamp(200px, 26vw, 330px);
+  object-fit: cover;
+}
+.gd-fig figcaption {
+  margin-top: 8px;
+  font-family: var(--gothic);
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
 /* ---------- 이 가이드의 순서 ---------- */
 .gd-toc-sec {
   padding: clamp(22px, 3vw, 34px) var(--pad) clamp(26px, 3.4vw, 40px);
@@ -163,7 +268,13 @@
 .gd-table td,
 .gd-table caption,
 .gd-toc a,
-.gd-hero-media figcaption {
+.gd-hero-media figcaption,
+.gd-byline,
+.gd-about-copy h2,
+.gd-about-copy > p,
+.gd-about-list b,
+.gd-about-list span,
+.gd-fig figcaption {
   word-break: keep-all;
   overflow-wrap: break-word;
 }
@@ -379,6 +490,8 @@
   .gd-hero-media { max-width: 620px; }
   .gd-toc { grid-template-columns: 1fr; }
   .gd-facts { grid-template-columns: 1fr; }
+  .gd-about { grid-template-columns: 1fr; }
+  .gd-about-media { max-width: 460px; }
 }
 
 @media (max-width: 860px) {
@@ -392,6 +505,13 @@
   .gd-hero h1 { font-size: 27px; line-height: 1.32; }
   .gd-hero-media img { height: 210px; }
   .gd-sum { font-size: 13.8px; line-height: 1.9; }
+  .gd-about { padding: 20px 14px 24px; gap: 14px; }
+  .gd-about-media img { height: 190px; }
+  .gd-about-copy h2 { font-size: 20px; }
+  .gd-about-list { grid-template-columns: 1fr; gap: 0; }
+  .gd-about-list li { display: grid; grid-template-columns: 7em minmax(0, 1fr); gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); }
+  .gd-about-list b { margin-bottom: 0; }
+  .gd-fig img { height: 180px; }
   .gd-sec { padding: 34px 14px 30px; }
   .gd-checks > li { padding: 14px 0 14px 40px; }
   .gd-checks b { font-size: 14px; }
