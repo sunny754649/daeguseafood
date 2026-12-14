@@ -51,6 +51,9 @@
 - zh-Hans: https://daeguseafood.com/zh-cn/ (简体中文)
 - zh-Hant: https://daeguseafood.com/zh-tw/ (繁體中文)
 
+## 한국어 가이드 (Korean guide)
+- https://daeguseafood.com/guide/ — 자갈치시장 횟집 고르는 법: 상차림비·조리비·무게 시세 확인 항목, 34개 메뉴 가격표, 인원별 구성, 자주 묻는 질문. 한국어 전용 페이지.
+
 ## 메뉴와 가격 (Menu — fixed prices, VAT included, 34 items)
 - 대방어 (소) / Winter Yellowtail (S) — 100,000원
 - 대방어 (중) / Winter Yellowtail (M) — 150,000원

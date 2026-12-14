@@ -137,4 +137,13 @@
       <image:loc>https://daeguseafood.com/assets/haemultang.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://daeguseafood.com/guide/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://daeguseafood.com/assets/table-spread.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>
